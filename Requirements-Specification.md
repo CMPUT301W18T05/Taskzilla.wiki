@@ -41,6 +41,29 @@
 
 `Basic flow:`
 
-
-
-
+<table style="border:none">
+	<tr>
+		<td style="text-align:right">Use Case Name</td>
+		<td>test</td>
+	</tr>
+	<tr>
+		<td style="text-align:right">Participating Actors</td>
+		<td>test</td>
+	</tr>
+	<tr>
+		<td style="text-align:right">Goal</td>
+		<td>test</td>
+	</tr>
+	<tr>
+		<td style="text-align:right">Trigger</td>
+		<td>test</td>
+	</tr>
+	<tr>
+		<td style="text-align:right">Precondition</td>
+		<td>test</td>
+	</tr>
+	<tr>
+		<td style="text-align:right">Postcondition</td>
+		<td>test</td>
+	</tr>
+</table>
