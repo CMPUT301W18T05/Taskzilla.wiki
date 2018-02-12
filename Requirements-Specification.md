@@ -1,6 +1,6 @@
 ***
 
-## List tasks
+## 1. List tasks
 `Participators:` user
 
 `Goal:` user sees a list of all the tasks
@@ -22,7 +22,7 @@
 
 ***
 
-## Add Task
+## 2. Add task
 
 `Participators: task requester`
 
@@ -47,7 +47,7 @@
 
 ***
 
-## View Tasks
+## 3. View tasks
 
 `Participators:`
 
@@ -70,7 +70,7 @@
 
 ***
 
-## Edit Tasks
+## 4. Edit tasks
 
 `Participators:`
 
@@ -93,7 +93,7 @@
 
 ***
 
-## Delete Tasks
+## 5. Delete tasks
 
 `Participators:`
 
@@ -116,7 +116,7 @@
 
 ***
 
-## Search for Task
+## 6. Search for task
 
 `Participators:`
 
@@ -139,7 +139,7 @@
 
 ***
 
-## User Login
+## 7. User login
 
 `Participators:`
 
@@ -162,7 +162,7 @@
 
 ***
 
-## Create New Profile
+## 8. Create new profile
 
 `Participators:`
 
@@ -185,7 +185,7 @@
 
 ***
 
-## Edit Profile
+## 9. Edit profile
 
 `Participators:`
 
@@ -208,7 +208,7 @@
 
 ***
 
-## View Other Profiles
+## 10. View other profiles
 
 `Participators:`
 
@@ -231,7 +231,7 @@
 
 ***
 
-## Bid on Task
+## 11. Bid on task
 
 `Participators:`
 
@@ -254,7 +254,7 @@
 
 ***
 
-## Attatch Photograph
+## 12. Attach photograph
 
 `Participators:`
 
@@ -277,7 +277,7 @@
 
 ***
 
-## View Photograph
+## 13. View photograph
 
 `Participators:`
 
@@ -300,7 +300,7 @@
 
 ***
 
-## Add Geolocation
+## 14. Add geolocation
 
 `Participators:`
 
@@ -323,7 +323,7 @@
 
 ***
 
-## Accept Bid
+## 15. Accept bid
 
 `Participators:`
 
@@ -346,7 +346,7 @@
 
 ***
 
-## My Bid Accepted
+## 16. My bid accepted
 
 `Participators:`
 
@@ -369,7 +369,7 @@
 
 ***
 
-## Decline Bid
+## 17. Decline bid
 
 `Participators:`
 
@@ -392,7 +392,7 @@
 
 ***
 
-## View Bids Tasks
+## 18. View bids tasks
 
 `Participators:`
 
@@ -415,7 +415,7 @@
 
 ***
 
-## Map of Tasks
+## 19. Map of tasks
 
 `Participators:`
 
@@ -438,7 +438,7 @@
 
 ***
 
-## View my Bids
+## 20. View my bids
 
 `Participators:`
 
@@ -461,7 +461,7 @@
 
 ***
 
-## View my Assigned Tasks
+## 21. View my assigned tasks
 
 `Participators:`
 
@@ -484,7 +484,7 @@
 
 ***
 
-## View Geolocation
+## 22. View geolocation
 
 `Participators:`
 
@@ -507,7 +507,7 @@
 
 ***
 
-## View Map of Tasks
+## 23. View map of tasks
 
 `Participators:`
 
