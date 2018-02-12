@@ -1,6 +1,5 @@
 
 ***
-
 ## List tasks
 `Participators:` user
 
