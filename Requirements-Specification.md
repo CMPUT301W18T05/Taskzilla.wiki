@@ -1,8 +1,5 @@
 <table>
     <tr>
-        <td>
-            Hello
-        </td>
     </tr>
 
     <tr>
