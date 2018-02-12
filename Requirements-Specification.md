@@ -1,26 +1,3 @@
-<table>
-    <tr>
-        <tr>
-            Hello
-        </tr>
-        <td>
-            List tasks
-        </td>
-         <td>
-            cell2
-        </td>
-    </tr>
-    <tr>
-        <td>
-            cell1
-        </td>
-        <td>
-            cell2
-        </td>
-    </tr>
-</table>
-
-
 # List tasks
 `Participators:` user
 
