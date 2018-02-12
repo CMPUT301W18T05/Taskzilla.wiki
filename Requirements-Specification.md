@@ -11,8 +11,6 @@
 
 `Basic flow:` user selects to go to the list page
 
-<hr></hr>
-
 # Show user tasks
 `Participators:`
 
