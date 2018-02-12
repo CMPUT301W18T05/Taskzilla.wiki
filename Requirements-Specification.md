@@ -19,7 +19,7 @@
 
 ***
 
-# Show user tasks
+## Show user tasks
 `Participators:`
 
 `Goal:`
@@ -30,7 +30,7 @@
 
 `Basic flow:`
 
-# some test case
+## some test case
 `Participators:`
 
 `Goal:`
