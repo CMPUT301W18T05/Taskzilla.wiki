@@ -33,9 +33,13 @@
 
 # Show user tasks
 `Participators:`
+
 `Goal:`
+
 `Precondition:`
+
 `Postcondition:`
+
 `Basic flow:`
 
 # some test case
