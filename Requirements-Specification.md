@@ -1,7 +1,7 @@
 
 ***
 
-## List tasks
+### List tasks
 `Participators:` user
 
 `Goal:` user sees a list of all the tasks
