@@ -72,24 +72,25 @@
 
 ## 4. Edit tasks
 
-`Participators:`
+`Participators: task requester`
 
-`Goal:`
+`Goal: change/edit task owned by requester`
 
-`Trigger:`
+`Trigger: task requester taps 'edit task' button`
 
-`Precondition:`
+`Precondition: no precondition`
 
-`Postcondition:`
+`Postcondition: task owned by requester is updated`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. task requester taps 'edit task'
+2. task requester changes info related to the task
+3. task requester finalises updates
+4. system updates the corresponding record
 
 `Exceptions:`
-* ...
-* ...
+* task requester clicks 'cancel', system should not apply any changes made
+* task requester tries to uploads a photo larger than 65536 bytes, system should throw and error and not allow the upload
 
 ***
 
