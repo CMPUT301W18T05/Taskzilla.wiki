@@ -2,9 +2,9 @@
     <tr>
         <td>
             Hello
-        
+        </td>
     </tr>
-</td>
+
     <tr>
         <td>
             List tasks
