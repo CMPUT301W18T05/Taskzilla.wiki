@@ -1,4 +1,4 @@
-# list tasks
+# List tasks
 `Participators:` user
 
 `Goal:` user sees a list of tasks
@@ -9,3 +9,4 @@
 
 `Postcondition:` the tasks are listed 
 
+`Basic flow:` user selects to go to the list page
