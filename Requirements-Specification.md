@@ -1,7 +1,27 @@
+<table>
+    <tr>
+        <td>
+            List tasks
+        </td>
+         <td>
+            cell2
+        </td>
+    </tr>
+    <tr>
+        <td>
+            cell1
+        </td>
+        <td>
+            cell2
+        </td>
+    </tr>
+</table>
+
+
 # List tasks
 `Participators:` user
 
-`Goal:` user sees a list of tasks
+`Goal:` user sees a list of all the tasks
 
 `Trigger:` user goes to tasks list page
 
@@ -11,5 +31,5 @@
 
 `Basic flow:` user selects to go to the list page
 
-# Show tasks
+# Show user tasks
 
