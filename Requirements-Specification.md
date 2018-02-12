@@ -11,9 +11,10 @@
 
 `Basic flow:` 
 * user selects to go to the list page
-* asda
+* app
 * sdaw
 
+***
 
 # Show user tasks
 `Participators:`
