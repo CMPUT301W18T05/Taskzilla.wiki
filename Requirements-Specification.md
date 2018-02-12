@@ -18,55 +18,513 @@
 3. test
 
 `Exceptions:`
-* 2.2 test
+* 2 test
+* 2.1 test
 
 ***
 
-## Show user tasks
-`Participators:`
+## View Tasks
+`Participators:` 
 
-`Goal:`
+`Goal:` 
 
-`Precondition:`
+`Trigger:` 
 
-`Postcondition:`
+`Precondition:` 
 
-`Basic flow:`
+`Postcondition:` 
 
-## some test case
-`Participators:`
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
 
-`Goal:`
+`Exceptions:`
+* ...
+* ...
 
-`Precondition:`
 
-`Postcondition:`
+***
 
-`Basic flow:`
+## Add Task
+`Participators:` 
 
-<table style="border:none">
-	<tr>
-		<td style="text-align:right">Use Case Name</td>
-		<td>test</td>
-	</tr>
-	<tr>
-		<td style="text-align:right">Participating Actors</td>
-		<td>test</td>
-	</tr>
-	<tr>
-		<td style="text-align:right">Goal</td>
-		<td>test</td>
-	</tr>
-	<tr>
-		<td style="text-align:right">Trigger</td>
-		<td>test</td>
-	</tr>
-	<tr>
-		<td style="text-align:right">Precondition</td>
-		<td>test</td>
-	</tr>
-	<tr>
-		<td style="text-align:right">Postcondition</td>
-		<td>test</td>
-	</tr>
-</table>
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Search for Task
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Edit Task
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Delete Task
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Bid on Task
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Accept Bid
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Decline Bid
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## User Login
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Create New Profile
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Edit Profile
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View Other Profiles
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Add Geolocation
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Attach Photograph
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View Photograhph
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## List Tasks
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View Bids
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View my Bids
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## Map of Tasks
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View my Assigned Tasks
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View Geolocation
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
+
+## View Map of Tasks
+`Participators:` 
+
+`Goal:` 
+
+`Trigger:` 
+
+`Precondition:` 
+
+`Postcondition:` 
+
+`Basic flow:` 
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+
+***
