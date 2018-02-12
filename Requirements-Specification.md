@@ -24,24 +24,26 @@
 
 ## Add Task
 
-`Participators:`
+`Participators: task requester`
 
-`Goal:`
+`Goal: advertise task for bidders`
 
-`Trigger:`
+`Trigger: task requester taps 'add task' button`
 
-`Precondition:`
+`Precondition: no precondition`
 
-`Postcondition:`
+`Postcondition: On success, the described task is advertised to bidders to bid on`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. task requester taps 'add task' button.
+2. system prompts task requester for details about task.
+3. task requester fills details appropriately.
+3. task requester finalises advertisement.
+4. system adds the task to its database to display to bidders with initial status: requested.
 
 `Exceptions:`
-* ...
-* ...
+* if title is not filled out, throw an error, require the requester to fill out title.
+* if the description is not filled out, throw an error, require the requester to fill out the description.
 
 ***
 
