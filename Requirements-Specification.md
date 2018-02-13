@@ -524,3 +524,49 @@
 * ...
 
 ***
+
+## 24. Task Completed
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+## 25. Task Incomplete
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
