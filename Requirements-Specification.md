@@ -118,24 +118,24 @@
 
 ## 6. Search for task
 
-`Participators:`
+`Participators: Task provider`
 
-`Goal:`
+`Goal: Look for task with given keywords`
 
-`Trigger:`
+`Trigger: Task provider taps search bar`
 
-`Precondition:`
+`Precondition: There exist tasks and the task provider knows what to search`
 
-`Postcondition:`
+`Postcondition: On success, tasks are displayed`
 
-`Basic flow:`
-1. ...
-2. ...
-3. ...
+`Basic flow: `
+1. Task provider taps search bar
+2. System prompts task provider to enter keywords
+3. Task provider enters keywords
+4. System presents tasks that contain the keywords
 
 `Exceptions:`
-* ...
-* ...
+* No tasks with matching keywords, system displays an error and tells user to input new keywords
 
 ***
 
