@@ -328,24 +328,23 @@
 
 ## 15. Accept bid
 
-`Participators:`
+`Participators:` Task Requester
 
-`Goal:`
+`Goal:` Accept the bid of a task provider
 
-`Trigger:`
+`Trigger:` Task requester clicks accept bid button
 
-`Precondition:`
+`Precondition:` A task provider has a bid on one of the tasks requested by the task requester
 
-`Postcondition:`
+`Postcondition:` Close bidding on the task and change status of task to assigned.
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task requester clicks accept bid button
+2. Close bidding
+3. Change status of task to assigned.
 
 `Exceptions:`
-* ...
-* ...
+* No exceptions possible
 
 ***
 
