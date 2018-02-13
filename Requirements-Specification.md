@@ -116,7 +116,7 @@
 ***
 
 
-## . View user's own tasks
+## 6. View user's own tasks
 
 `Participators:` user
 
