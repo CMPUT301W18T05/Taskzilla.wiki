@@ -334,7 +334,7 @@
 
 `Trigger:` Task requester clicks accept bid button
 
-`Precondition:` A task provider has a bid on one of the tasks requested by the task requester
+`Precondition:` A task provider has a bid on the task requested.
 
 `Postcondition:` Close bidding on the task and change status of task to assigned.
 
