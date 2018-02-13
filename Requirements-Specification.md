@@ -259,43 +259,42 @@
 
 ## 12. Attach photograph
 
-`Participators:`
+`Participators:` Task Requester
 
-`Goal:`
+`Goal:` Task Requester attaches one or more photographs to the details of the task
 
-`Trigger:`
+`Trigger:` Task Requester chooses to attach one or more photographs when editing their task
 
-`Precondition:`
+`Precondition:` Task Requester has added a task, Each photograph is under 65536 bytes in size
 
-`Postcondition:`
+`Postcondition:` One or more photographs are attached to the task and can be viewed
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task Requester selects the "Attach Photographs" option while editing their task
+2. System shows all of the photographs that are stored in the Task Requester's images folder
+3. Task Requester browses photographs and selects one or more to attach
+4. System attaches the selected photographs and their thumbnails are displayed in the details of the task
 
 `Exceptions:`
-* ...
-* ...
+* 3. If any photograph is greater than or equal to 65536 bytes in size, notify the Task Requester and return to step 2
 
 ***
 
 ## 13. View photograph
 
-`Participators:`
+`Participators:` Task Requester, Task Provider
 
-`Goal:`
+`Goal:` Task Requester or Task Provider can view full sized photographs
 
-`Trigger:`
+`Trigger:` Task Requester or Task Provider taps on a thumbnail for a photograph
 
-`Precondition:`
+`Precondition:` Task Requester or Task Provider are viewing all details for a given task, There is at least one photograph attached to the task
 
-`Postcondition:`
+`Postcondition:` The full sized photograph is displayed
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task Requester or Task Provider taps on a thumbnail for a photograph
+2. The full sized photograph is displayed
 
 `Exceptions:`
 * ...
@@ -305,20 +304,21 @@
 
 ## 14. Add geolocation
 
-`Participators:`
+`Participators:` Task Requester
 
-`Goal:`
+`Goal:` Task Requester adds a location to the details of the task
 
-`Trigger:`
+`Trigger:` Task Requester chooses to add a location when editing their task
 
-`Precondition:`
+`Precondition:` Task Requester has added a task
 
-`Postcondition:`
+`Postcondition:` The specified location is added to the details of the task
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task Requester selects the "Add Location" option while editing their task
+2. System displays a map centered on the Task Requester's current location
+3. Task Requester scrolls through the map and selects a location
+4. System adds a minimap centered around the selected location to the details of the task
 
 `Exceptions:`
 * ...
@@ -482,20 +482,19 @@
 
 ## 22. View geolocation
 
-`Participators:`
+`Participators:` Task Requester, Task Provider
 
-`Goal:`
+`Goal:` Task Requester or Task Provider can view a task location on a full sized map
 
-`Trigger:`
+`Trigger:` Task Requester or Task Provider taps on the minimap 
 
-`Precondition:`
+`Precondition:` Task Requester or Task Provider are viewing all details for a given task, There is a geolocation added to the task
 
-`Postcondition:`
+`Postcondition:` A full sized map centered around the task location is displayed
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task Requester or Task Provider taps on the minimap
+2. The full sized map is displayed
 
 `Exceptions:`
 * ...
