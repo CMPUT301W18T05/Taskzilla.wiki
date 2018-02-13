@@ -1,23 +1,21 @@
 ***
-## 1. List tasks
+## 1. List all tasks
 `Participators:` user
 
 `Goal:` user sees a list of all the tasks
 
 `Trigger:` user goes to tasks list page
 
-`Precondition:` there exists tasks, user is logged in
+`Precondition:` there exists tasks, user is logged in, user is at the tasks list page
 
-`Postcondition:` the tasks are listed 
+`Postcondition:` the tasks are listed in alphanumeric order
 
 `Basic flow:` 
-1. test
-2. test
-3. test
+1. user arrives at tasks list page
+2. app lists all tasks in order
 
 `Exceptions:`
-* 2 test
-* 2.1 test
+* 2 if there are no tasks, display a message saying no tasks
 
 ***
 
@@ -37,7 +35,7 @@
 1. task requester taps 'add task' button.
 2. system prompts task requester for details about task.
 3. task requester fills details appropriately.
-3. task requester finalises advertisement.
+3. task requester finalizes advertisement.
 4. system adds the task to its database to display to bidders with initial status: requested.
 
 `Exceptions:`
@@ -46,7 +44,7 @@
 
 ***
 
-## 3. View tasks
+## 3. View user tasks
 
 `Participators:`
 
@@ -84,7 +82,7 @@
 `Basic flow:`
 1. task requester taps 'edit task'
 2. task requester changes info related to the task
-3. task requester finalises updates
+3. task requester finalizes updates
 4. system updates the corresponding record
 
 `Exceptions:`
@@ -116,26 +114,26 @@
 
 ***
 
-## 6. Search for task
+## 6. Search for tasks
 
-`Participators: Task provider`
+`Participators:`
 
-`Goal: Look for task with given keywords`
+`Goal:`
 
-`Trigger: Task provider taps search bar`
+`Trigger:`
 
-`Precondition: There exist tasks and the task provider knows what to search`
+`Precondition:`
 
-`Postcondition: On success, tasks are displayed`
+`Postcondition:`
 
-`Basic flow: `
-1. Task provider taps search bar
-2. System prompts task provider to enter keywords
-3. Task provider enters keywords
-4. System presents tasks that contain the keywords
+`Basic flow:`
+1. ...
+2. ...
+3. ...
 
 `Exceptions:`
-* No tasks with matching keywords, system displays an error and tells user to input new keywords
+* ...
+* ...
 
 ***
 
