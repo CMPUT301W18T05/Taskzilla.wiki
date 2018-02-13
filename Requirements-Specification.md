@@ -391,24 +391,23 @@
 
 ## 18. View bids on task
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` List all the bids on a task
 
-`Trigger:`
+`Trigger:` User selects to view a task
 
-`Precondition:`
+`Precondition:` Task exists
 
-`Postcondition:`
+`Postcondition:` If possible, app lists the bids on a task in ascending order
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User clicks to view a task
+2. App lists the bids on a task
 
 `Exceptions:`
-* ...
-* ...
+* 2 If no bids on the task
+* 2.1 System displays 'no bids' message of some sort.
 
 ***
 
