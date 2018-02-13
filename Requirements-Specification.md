@@ -236,24 +236,25 @@
 
 ## 11. Bid on task
 
-`Participators:`
+`Participators: Task provider`
 
-`Goal:`
+`Goal: Bid on a task`
 
-`Trigger:`
+`Trigger: Task provider clicks on the 'bid' button in one of the task`
 
-`Precondition:`
+`Precondition: The task status is requested or bidded`
 
-`Postcondition:`
+`Postcondition: Bid has been placed on the task`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task provider selects a task
+2. Task provider taps 'bid'
+3. System prompts task provider to place a bid and a comment
+4. Task provider fills details appropriately
+5. System places bid on task
 
 `Exceptions:`
-* ...
-* ...
+* Task provider bids a negative value, system should throw an error telling them to change it
 
 ***
 
