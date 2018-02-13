@@ -90,7 +90,7 @@
 
 `Exceptions:`
 * task requester clicks 'cancel', system should not apply any changes made
-* task requester tries to uploads a photo larger than 65536 bytes, system should throw and error and not allow the upload
+* task requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
 
 ***
 
@@ -165,24 +165,26 @@
 
 ## 8. Create new profile
 
-`Participators:`
+`Participators: User`
 
-`Goal:`
+`Goal: Create profile for use in the app`
 
-`Trigger:`
+`Trigger: User clicks 'register' button`
 
-`Precondition:`
+`Precondition: No precondition`
 
-`Postcondition:`
+`Postcondition: Profile is created`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User taps 'register'
+2. System prompts user to insert info related to himself
+3. User fills in info 
+4. System adds profile to database
 
 `Exceptions:`
-* ...
-* ...
+* User doesn't fill out all required info, system should throw an error telling them to fill it in
+* User inserts invalid characters/too many characters in text boxes, system should throw an error 
+  telling them to make changes
 
 ***
 
