@@ -23,6 +23,19 @@
 * 
 
 ## review management 
+* write a review for target user
+* view reviews of target user
+* view own reviews
 * 
+ 
 
 ## Misc
+*
+*
+*
+
+
+## add later?
+* view other user's tasks
+* delete reviews
+*
