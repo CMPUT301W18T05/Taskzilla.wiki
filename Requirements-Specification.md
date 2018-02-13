@@ -370,24 +370,22 @@
 
 ## 17. Decline bid
 
-`Participators:`
+`Participators:` Task requester
 
-`Goal:`
+`Goal:` Decline bid of a task provider
 
-`Trigger:`
+`Trigger:` Task requester clicks decline bid button
 
-`Precondition:`
+`Precondition:` A task provider has a bid on the task requested
 
-`Postcondition:`
+`Postcondition:` Kick the task provider out of bidding and delete bid
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task provider clicks decline bid button
+2. Delete bid/kick task provider
 
 `Exceptions:`
-* ...
-* ...
+* No exceptions possible
 
 ***
 
