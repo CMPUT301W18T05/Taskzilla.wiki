@@ -6,16 +6,39 @@
 
 `Trigger:` user goes to tasks list page
 
-`Precondition:` user is logged in, user is at the tasks list page
+`Precondition:` user is logged in
 
-`Postcondition:` the tasks are listed in alphanumeric order
+`Postcondition:` the tasks are listed in order
 
 `Basic flow:` 
 1. user arrives at tasks list page
-2. app lists all tasks in order
+2. system retrieves a list of all the tasks with basic information from database
+3. app lists all tasks in order
 
 `Exceptions:`
-* 2 if there are no tasks, display a message saying no tasks
+* 3 if there are no tasks, display a message saying no tasks
+
+***
+## 2. Search for task
+
+`Participators:` user
+
+`Goal:` user sees a list of all the tasks that fulfill the search condition
+
+`Trigger:` user enters search conditions and selects search
+
+`Precondition:` user is at the all task list page
+
+`Postcondition:` the tasks fulfilling the search condition are listed in order
+
+`Basic flow:` 
+1. user enters search conditions and selects search
+2. system retrieves a list tasks with basic information that fulfill the search condition from database
+3. app lists all tasks in order
+
+`Exceptions:`
+* 3 if there are no tasks fulfilling search condition, display a message saying so
+
 
 ***
 
