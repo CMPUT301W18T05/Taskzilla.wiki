@@ -2,22 +2,27 @@
 * list all tasks
 * search for tasks
 * view all my tasks
-* view all other user tasks
 * view selected task
-* add task
+* add a task
 * delete my task
 * edit my task
 *
 
-
-
-
 ## User profile management
-
+* view my profile
+* view other user's profile
+* edit my profile
+* create new profile
+* user login
+*
 
 
 ## Bid management
+* bid/rebid on task
+* change minimum bid for my task
+* 
 
-
+## review management 
+* 
 
 ## Misc
