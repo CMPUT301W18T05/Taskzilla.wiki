@@ -347,24 +347,21 @@
 
 ## 16. My bid accepted
 
-`Participators:`
+`Participators: Task provider`
 
-`Goal:`
+`Goal: notify the task provider that his bid has been accepted by the task requester`
 
-`Trigger:`
+`Trigger: task requester accepts the task providers bid`
 
-`Precondition:`
+`Precondition: task provider has bid on the task; task provider has accepted the bid`
 
-`Postcondition:`
+`Postcondition: notification on the task provider's device that the bid has been accepted`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Notification is delivered to the task provider's device
 
 `Exceptions:`
-* ...
-* ...
+* No exceptions are possible
 
 ***
 
@@ -462,24 +459,23 @@
 
 ## 21. View my assigned tasks
 
-`Participators:`
+`Participators: task provider`
 
-`Goal:`
+`Goal: display a list of tasks assigned to this task provider`
 
-`Trigger:`
+`Trigger: task provider taps 'view my tasks' button`
 
-`Precondition:`
+`Precondition: task provider logged in`
 
-`Postcondition:`
+`Postcondition: list of currently assigned tasks displayed to the task provider`
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. task provider taps 'view my assigned tasks'
+2. system provides a list of tasks that are assigned to this task provider
 
 `Exceptions:`
-* ...
-* ...
+* 1. task provider has no assigned tasks
+* 1.1 system displays no assigned tasks
 
 ***
 
