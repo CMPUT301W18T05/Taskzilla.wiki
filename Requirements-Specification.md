@@ -208,13 +208,13 @@
 
 ## 10. View other profiles
 
-`Participators:`
+`Participators:` user, target user
 
-`Goal:`
+`Goal:` user sees target user's profile details
 
-`Trigger:`
+`Trigger:` user selects to view target user's profile
 
-`Precondition:`
+`Precondition:` 
 
 `Postcondition:`
 
