@@ -220,18 +220,16 @@
 
 `Trigger:` user selects to view target user's profile
 
-`Precondition:` 
+`Precondition:` target user's profile exists
 
-`Postcondition:`
+`Postcondition:` user is directed to target user's profile page
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. user selects to view target user's profile
+2. user is directed to target user's profile page
 
 `Exceptions:`
-* ...
-* ...
+* if target user's account no longer exists, raise an error saying so
 
 ***
 
@@ -441,24 +439,22 @@
 
 ## 20. View my bids
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` User sees their bids on tasks
 
-`Trigger:`
+`Trigger:` User selects to view their bids 
 
-`Precondition:`
+`Precondition:` None
 
-`Postcondition:`
+`Postcondition:` User is directed to a page with a list with user's bids on tasks
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to view their bids 
+2. User is directed to a page with a list with user's bids on tasks
 
 `Exceptions:`
-* ...
-* ...
+* If user does not have any bids then display a message saying so
 
 ***
 
