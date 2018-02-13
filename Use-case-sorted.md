@@ -1,7 +1,6 @@
 ## Task management 
 * list all tasks    
-* search for tasks    4.1.1
-* sort task list    4.2.1
+* search for tasks    4.1.1   4.2.1
 * add a task    1.1.1
 * delete my task    1.4.1
 * edit my task    1.3.1
