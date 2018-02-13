@@ -1,5 +1,4 @@
 ***
-
 ## 1. List tasks
 `Participators:` user
 
@@ -24,15 +23,15 @@
 
 ## 2. Add task
 
-`Participators: task requester`
+`Participators:` task requester
 
-`Goal: advertise task for bidders`
+`Goal:` advertise task for bidders
 
-`Trigger: task requester taps 'add task' button`
+`Trigger:` task requester taps 'add task' button
 
-`Precondition: no precondition`
+`Precondition:` no precondition
 
-`Postcondition: On success, the described task is advertised to bidders to bid on`
+`Postcondition:` On success, the described task is advertised to bidders to bid on
 
 `Basic flow:`
 1. task requester taps 'add task' button.
@@ -72,15 +71,15 @@
 
 ## 4. Edit tasks
 
-`Participators: task requester`
+`Participators:` task requester
 
-`Goal: change/edit task owned by requester`
+`Goal:` change/edit task owned by requester
 
-`Trigger: task requester taps 'edit task' button`
+`Trigger:` task requester taps 'edit task' button
 
-`Precondition: no precondition`
+`Precondition:` no precondition
 
-`Postcondition: task owned by requester is updated`
+`Postcondition:` task owned by requester is updated
 
 `Basic flow:`
 1. task requester taps 'edit task'
@@ -165,15 +164,15 @@
 
 ## 8. Create new profile
 
-`Participators: User`
+`Participators:` User
 
-`Goal: Create profile for use in the app`
+`Goal:` Create profile for use in the app
 
-`Trigger: User clicks 'register' button`
+`Trigger:` User clicks 'register' button
 
-`Precondition: No precondition`
+`Precondition:` No precondition
 
-`Postcondition: Profile is created`
+`Postcondition:` Profile is created
 
 `Basic flow:`
 1. User taps 'register'
@@ -236,15 +235,15 @@
 
 ## 11. Bid on task
 
-`Participators: Task provider`
+`Participators:` Task provider
 
-`Goal: Bid on a task`
+`Goal:` Bid on a task
 
-`Trigger: Task provider clicks on the 'bid' button in one of the task`
+`Trigger:` Task provider clicks on the 'bid' button in one of the task
 
-`Precondition: The task status is requested or bidded`
+`Precondition:` The task status is requested or bidded
 
-`Postcondition: Bid has been placed on the task`
+`Postcondition:` Bid has been placed on the task
 
 `Basic flow:`
 1. Task provider selects a task
