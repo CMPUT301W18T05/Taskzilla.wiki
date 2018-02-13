@@ -91,24 +91,24 @@
 
 ## 5. Delete tasks
 
-`Participators:`
+`Participators:` Task requester
 
-`Goal:`
+`Goal:` Task deleted
 
-`Trigger:`
+`Trigger:` Task requester clicks delete button
 
-`Precondition:`
+`Precondition:` Task exists
 
-`Postcondition:`
+`Postcondition:` Task owned by the task requester is deleted
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task requester clicks delete button on task they own
+2. System prompts task requester asking if they're sure
+3. Task deleted
 
 `Exceptions:`
-* ...
-* ...
+* 2 If task requester clicks 'cancel'
+* 2.1 Task is not deleted
 
 ***
 
@@ -328,7 +328,7 @@
 
 ## 15. Accept bid
 
-`Participators:` Task Requester
+`Participators:` Task requester
 
 `Goal:` Accept the bid of a task provider
 
@@ -341,7 +341,7 @@
 `Basic flow:`
 1. Task requester clicks accept bid button
 2. Close bidding
-3. Change status of task to assigned.
+3. Change status of task to assigned
 
 `Exceptions:`
 * No exceptions possible
@@ -407,7 +407,7 @@
 
 `Exceptions:`
 * 2 If no bids on the task
-* 2.1 System displays 'no bids' message of some sort.
+* 2.1 System displays 'no bids' message of some sort
 
 ***
 
