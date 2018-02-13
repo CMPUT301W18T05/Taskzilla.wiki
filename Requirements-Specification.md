@@ -392,7 +392,7 @@
 
 ***
 
-## 18. View bids tasks
+## 18. View bids on task
 
 `Participators:`
 
