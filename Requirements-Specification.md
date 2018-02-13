@@ -19,6 +19,7 @@
 * 3 if there are no tasks, display a message saying no tasks
 
 ***
+
 ## 2. Search for task
 
 `Participators:` user
@@ -39,10 +40,9 @@
 `Exceptions:`
 * 3 if there are no tasks fulfilling search condition, display a message saying so
 
-
 ***
 
-## 2. Add task
+## 3. Add task
 
 `Participators:` task requester
 
@@ -67,7 +67,56 @@
 
 ***
 
-## 3. View user's own tasks
+## 4. Delete tasks
+
+`Participators:` Task requester
+
+`Goal:` Task deleted
+
+`Trigger:` Task requester clicks delete button
+
+`Precondition:` Task exists
+
+`Postcondition:` Task owned by the task requester is deleted
+
+`Basic flow:`
+1. Task requester clicks delete button on task they own
+2. System prompts task requester asking if they're sure
+3. Task deleted from database
+
+`Exceptions:`
+* 1 *James: i think there should be a condition where you cant delete a task that is already assigned*
+* 2 If task requester clicks 'cancel' task is not deleted
+
+***
+
+## 5. Edit tasks
+
+`Participators:` task requester
+
+`Goal:` change/edit task owned by requester
+
+`Trigger:` task requester taps 'edit task' button
+
+`Precondition:` no precondition
+
+`Postcondition:` task owned by requester is updated
+
+`Basic flow:`
+1. task requester taps 'edit task'
+2. system directs task requester to a new page with info to edit
+2. task requester changes info related to the task
+3. task requester finalizes updates
+4. system updates the corresponding record in the database
+
+`Exceptions:`
+* task requester clicks 'cancel', system should not apply any changes made
+* task requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
+
+***
+
+
+## . View user's own tasks
 
 `Participators:` user
 
@@ -85,76 +134,6 @@
 
 `Exceptions:`
 * 2 if user does no own any tasks then display a message saying no tasks
-
-***
-
-## 4. Edit tasks
-
-`Participators:` task requester
-
-`Goal:` change/edit task owned by requester
-
-`Trigger:` task requester taps 'edit task' button
-
-`Precondition:` no precondition
-
-`Postcondition:` task owned by requester is updated
-
-`Basic flow:`
-1. task requester taps 'edit task'
-2. task requester changes info related to the task
-3. task requester finalizes updates
-4. system updates the corresponding record
-
-`Exceptions:`
-* task requester clicks 'cancel', system should not apply any changes made
-* task requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
-
-***
-
-## 5. Delete tasks
-
-`Participators:` Task requester
-
-`Goal:` Task deleted
-
-`Trigger:` Task requester clicks delete button
-
-`Precondition:` Task exists
-
-`Postcondition:` Task owned by the task requester is deleted
-
-`Basic flow:`
-1. Task requester clicks delete button on task they own
-2. System prompts task requester asking if they're sure
-3. Task deleted
-
-`Exceptions:`
-* 2 If task requester clicks 'cancel'
-* 2.1 Task is not deleted
-
-***
-
-## 6. Search for tasks
-
-`Participators: Task provider`
-
-`Goal: Look for task with given keywords`
-
-`Trigger: Task provider taps search bar`
-
-`Precondition: There exist tasks and the task provider knows what to search`
-
-`Postcondition: On success, tasks are displayed`
-
-`Basic flow: `
-1. Task provider taps search bar
-2. System prompts task provider to enter keywords
-3. Task provider enters keywords
-4. System presents tasks that contain the keywords
-
-`Exceptions:`
-* 4. No tasks with matching keywords, system displays an error and tells user to input new keywords
 
 ***
 
