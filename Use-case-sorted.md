@@ -6,7 +6,7 @@
 * add a task
 * delete my task
 * edit my task
-*
+* change status of task to assigned/requested
 
 ## User profile management
 * view my profile
@@ -30,12 +30,13 @@
  
 
 ## Misc
-*
-*
-*
+* view geolocation 
+* view map of tasks
+* 
 
 
 ## add later?
 * view other user's tasks
 * delete reviews
-*
+* retract bid
+* attach photo
