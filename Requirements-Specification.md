@@ -6,7 +6,7 @@
 
 `Trigger:` user goes to tasks list page
 
-`Precondition:` there exists tasks, user is logged in, user is at the tasks list page
+`Precondition:` user is logged in, user is at the tasks list page
 
 `Postcondition:` the tasks are listed in alphanumeric order
 
@@ -44,26 +44,24 @@
 
 ***
 
-## 3. View user tasks
+## 3. View user's own tasks
 
-`Participators:`
+`Participators:` user
 
-`Goal:`
+`Goal:` user sees all tasks posted by user and the tasks the user is working on
 
-`Trigger:`
+`Trigger:` user selects to view tasks in user's profile
 
-`Precondition:`
+`Precondition:` user is logged in, user is at user's profile page
 
-`Postcondition:`
+`Postcondition:` user is directed to a page with lists that contain user's tasks
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. user selects to view tasks at user's profile
+2. user is directed to a page with lists that contain user's tasks
 
 `Exceptions:`
-* ...
-* ...
+* 2 if user does no own any tasks then display a message saying no tasks
 
 ***
 
