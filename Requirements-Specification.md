@@ -114,24 +114,24 @@
 
 ## 6. Search for tasks
 
-`Participators:`
+`Participators: Task provider`
 
-`Goal:`
+`Goal: Look for task with given keywords`
 
-`Trigger:`
+`Trigger: Task provider taps search bar`
 
-`Precondition:`
+`Precondition: There exist tasks and the task provider knows what to search`
 
-`Postcondition:`
+`Postcondition: On success, tasks are displayed`
 
-`Basic flow:`
-1. ...
-2. ...
-3. ...
+`Basic flow: `
+1. Task provider taps search bar
+2. System prompts task provider to enter keywords
+3. Task provider enters keywords
+4. System presents tasks that contain the keywords
 
 `Exceptions:`
-* ...
-* ...
+* 4. No tasks with matching keywords, system displays an error and tells user to input new keywords
 
 ***
 
@@ -177,9 +177,9 @@
 4. System adds profile to database
 
 `Exceptions:`
-* User doesn't fill out all required info, system should throw an error telling them to fill it in
-* User inserts invalid characters/too many characters in text boxes, system should throw an error 
-  telling them to make changes
+* 4. User doesn't fill out all required info, system should throw an error telling them to fill it in
+* 4. User inserts invalid characters/too many characters in text boxes, system should throw an error 
+     telling them to make changes
 
 ***
 
@@ -249,7 +249,7 @@
 5. System places bid on task
 
 `Exceptions:`
-* Task provider bids a negative value, system should throw an error telling them to change it
+* 5. Task provider bids a negative value, system should throw an error telling them to change it
 
 ***
 
