@@ -137,24 +137,27 @@
 
 ## 7. User login
 
-`Participators:`
+`Participators:` Task Providers and Task Requesters
 
-`Goal:`
+`Goal:` Let the user log into their account
 
-`Trigger:`
+`Trigger:` Login button is clicked
 
-`Precondition:`
+`Precondition:` User has an account created and knows their login info
 
-`Postcondition:`
+`Postcondition:` User is logged into their account and their information loaded
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User clicks on the login button
+2. System navigates the user to the login page
+3. User fills out the fields with their credentials
+4. User clicks a enter button confirming their info
+5. System verifies the login credentials provided and logs the user into their account
 
 `Exceptions:`
-* ...
-* ...
+* 5 There is no account with the provided login information
+* 5.1 System displays an error
+* 5.2 System returns to step 2
 
 ***
 
@@ -185,24 +188,27 @@
 
 ## 9. Edit profile
 
-`Participators:`
+`Participators:` Task Providers and Task Requesters
 
-`Goal:`
+`Goal:` Let the user edit their profile info
 
-`Trigger:`
+`Trigger:` Edit profile button is clicked
 
-`Precondition:`
+`Precondition:` User must have an existing profile and be logged in
 
-`Postcondition:`
+`Postcondition:` User’s profile info is edited
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User clicks on the edit profile button
+2. System navigates the user the edit profile page
+3. User edits the fields they wish to change
+4. User clicks on a button to finalized their updates
+5. System updates their profile with the new info provided
 
 `Exceptions:`
-* ...
-* ...
+* 5 Some fields are incorrectly filled
+* 5.1 An error message is displayed
+
 
 ***
 
@@ -413,24 +419,23 @@
 
 ## 19. Map of tasks
 
-`Participators:`
+`Participators:` Task Provider (Primary)
 
-`Goal:`
+`Goal:` Task providers finds nearby tasks
 
-`Trigger:`
+`Trigger:` User presses on a map/nearby tasks button
 
-`Precondition:`
+`Precondition:` User has location services enabled on their device or has knowledge of their current location
 
-`Postcondition:`
+`Postcondition:` User is greeted with a 5km map of their area and nearby tasks they can bid on
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. Task provider clicks Map/Nearby tasks button
+2. System obtains the users location and displays an interactive map with all nearby tasks
 
 `Exceptions:`
-* ...
-* ...
+* 2 If location can not be obtained from Task Provider’s device
+* 2.1 System prompts user to enter their current location
 
 ***
 
