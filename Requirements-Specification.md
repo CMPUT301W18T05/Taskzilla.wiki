@@ -1,4 +1,5 @@
 ***
+### Task management
 ## 1. List all tasks
 `Participators:` user
 
@@ -239,9 +240,9 @@
 
 `Trigger:` Task Requester chooses to attach photographs when editing/creating their task
 
-`Precondition:` Task Requester has added a task, Each photograph is under 65536 bytes in size
+`Precondition:` Task Requester is adding/editing a task 
 
-`Postcondition:` Photographs are attached to the task and can be viewed
+`Postcondition:` Photographs are attached to the task details and can be viewed
 
 `Basic flow:`
 1. Task Requester selects the "Attach Photographs" option while editing their task
@@ -254,7 +255,7 @@
 * 3. Requester can only attach 9 photos
 
 ***
-
+### User profile management
 ## 12. View other profiles
 
 `Participators:` User, target user
@@ -376,7 +377,7 @@
 * ...
 
 ***
-
+### Bid management
 ## 17. Bid/rebid on task
 
 `Participators:` Provider
@@ -484,7 +485,7 @@
 * If there are no other bidders then the task status changes back to requested
 
 ***
-
+### Review management
 ## 22. Write Review for target user 
 
 `Participators:`
@@ -553,7 +554,7 @@
 * ...
 
 ***
-
+### Misc.
 ## 25. View geolocation details of a task
 
 `Participators:` User
@@ -600,12 +601,30 @@
 
 ***
 
+##  28. Compress incoming photos
+
+`Participators:` Requester 
+
+`Goal:` Incoming photos greater than 65536 bytes are compressed to 65536 bytes
+
+`Trigger:` Requester uploads photo with file size greater than 65536 bytes 
+
+`Precondition:` Number of existing photos not greater than 9
+
+`Postcondition:` Uploaded photo compressed to 65536 bytes and added to database 
+
+`Basic flow:`
+1. 
+2. 
+3. 
+
+`Exceptions:`
+* 
+* 
+
+***
 
 ### drafts
-
-
-
-
 ## . View photograph
 
 `Participators:` Requester or Provider
@@ -675,7 +694,7 @@
 
 ***
 
-## 28. Map of tasks
+## . Map of tasks
 
 `Participators:` User
 
