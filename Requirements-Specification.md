@@ -262,7 +262,7 @@
 
 ## 30. Attach photograph
 
-`Participators:` Task Requester
+`Participators:` Requester
 
 `Goal:` Task Requester attaches one or more photographs to the details of the task
 
@@ -280,7 +280,7 @@
 
 `Exceptions:`
 * 3. If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
-* 3. Requester can only attack 9 photos
+* 3. Requester can only attach 9 photos
 
 ***
 
@@ -288,33 +288,33 @@
 
 `Participators:` Requester or Provider
 
-`Goal:` Task Requester or Task Provider can view full sized photographs
+`Goal:` Requester or Provider can view full sized photographs
 
-`Trigger:` Task Requester or Task Provider taps on a thumbnail for a photograph
+`Trigger:` Requester or Provider taps on a thumbnail for a photograph
 
-`Precondition:` Task Requester or Task Provider are viewing all details for a given task, There is at least one photograph attached to the task
+`Precondition:` Requester or Provider are viewing all details for a given task, There is at least one photograph attached to the task
 
 `Postcondition:` The full sized photograph is displayed
 
 `Basic flow:`
-1. Task Requester or Task Provider taps on a thumbnail for a photograph
+1. Requester or Provider taps on a thumbnail for a photograph
 2. The full sized photograph is displayed
 
 `Exceptions:`
 * ...
-* ...
+
 
 ***
 
 ## . Add geolocation
+ 
+`Participators:` Requester
 
-`Participators:` Task Requester
+`Goal:` Requester adds a location to the details of the task
 
-`Goal:` Task Requester adds a location to the details of the task
+`Trigger:` Requester chooses to add a location detail when editing/creating their task
 
-`Trigger:` Task Requester chooses to add a location when editing their task
-
-`Precondition:` Task Requester has added a task
+`Precondition:` Requester has added a task
 
 `Postcondition:` The specified location is added to the details of the task
 
@@ -332,65 +332,65 @@
 
 ## 21. Accept bid
 
-`Participators:` Task requester
+`Participators:` Requester
 
-`Goal:` Accept the bid of a task provider
+`Goal:` Accept the bid of a Provider
 
-`Trigger:` Task requester clicks accept bid button
+`Trigger:` Requester clicks accept bid button
 
-`Precondition:` A task provider has a bid on the task requested
+`Precondition:` A Provider has a bid on the task requested
 
 `Postcondition:` Close bidding on the task and change status of task to assigned
 
 `Basic flow:`
 1. Task requester clicks accept bid button
-2. Close bidding
-3. Change status of task to assigned
+2. System prompts Requester to review details and verify if they are certain
+3. System changes task status to assigned
 
 `Exceptions:`
-* No exceptions possible
+* None
 
 ***
 
 ## 20. Notify bid accepted
 
-`Participators:` Task provider
+`Participators:` Provider
 
-`Goal:` notify the task provider that their bid has been accepted by the task requester
+`Goal:` Notify the Provider that their bid has been accepted by the Requester
 
-`Trigger:` task requester accepts the task providers bid
+`Trigger:` Requester accepts the Providers bid
 
-`Precondition:` task provider has bid on the task
+`Precondition:` Provider has bid on the task
 
-`Postcondition:` notification on the task provider's device that the bid has been accepted
+`Postcondition:` Notification on the Provider's device that the bid has been accepted
 
 `Basic flow:`
-1. Task requester accepts task provider's bid
-2. System sends notification to the task provider's device
+1. Requester accepts Provider's bid
+2. System sends notification to the Provider's device
 
 `Exceptions:`
-* 2 if task provider disables notifications then no notifications is sent do provider's device
+* 2 If Provider disables notifications then no notifications is sent to Provider's device
 
 ***
 
 ## 22. Decline bid
 
-`Participators:` Task requester
+`Participators:` Requester
 
-`Goal:` Decline bid of a task provider
+`Goal:` Decline bid of a Provider
 
-`Trigger:` Task requester clicks decline bid button
+`Trigger:` Requester clicks decline bid button
 
-`Precondition:` A task provider has a bid on the task requested
+`Precondition:` A Provider has a bid on the task requested
 
-`Postcondition:` Kick the task provider out of bidding and delete bid
+`Postcondition:` Kick the Provider out of bidding and delete bid
 
 `Basic flow:`
 1. Task provider clicks decline bid button
-2. Delete bid/kick task provider
+2. System deletes bid 
 
 `Exceptions:`
-* No exceptions possible
+* If there are no other bidders then the task status changes back to requested
 
 ***
 
