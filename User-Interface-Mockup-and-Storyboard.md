@@ -1,1 +1,1 @@
-![taskzilla_storyboard](https://www.dropbox.com/s/n3wzmii2f6keb6y/taskzilla_storyboard.png?dl=0)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/MwD3n"><a href="//imgur.com/MwD3n"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
