@@ -38,7 +38,6 @@
 25. view geo location details of task    10.1.1   10.2.1
 26. view map of tasks    10.3.1
 27. compress incoming photos greater than max size to max size    9.3.1
-28. attach photo to task details
 
 ## add later?
 * change minimum bid for my task
