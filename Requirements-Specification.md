@@ -116,24 +116,72 @@
 
 ***
 
-## . View user's own tasks
+## 6. Change status of task
 
-`Participators:` user
+`Participators:` Provider or Requester
 
-`Goal:` user sees all tasks posted by user and the tasks the user is working on
+`Goal:` Change status of a task to requested/bidded/assigned/done when Provider, Requester changes something
 
-`Trigger:` user selects to view tasks in user's profile
+`Trigger:` A Provider withdraws a bid when there are no other bidders, 
+* Provider bids on a status: requested task
+* Requester accepts a Provider's bid
+* Requester sets the task status to done
+* Requester declines a provider's bid
 
-`Precondition:` user is logged in, user is at user's profile page
+`Precondition:` Nothing really
 
-`Postcondition:` user is directed to a page with lists that contain user's tasks
+`Postcondition:` Task status is changed
 
 `Basic flow:`
-1. user selects to view tasks at user's profile
-2. user is directed to a page with lists that contain user's tasks
+1. Provider or Requester changes something that invokes a task status change
+2. System changes task status appropriately
 
 `Exceptions:`
-* 2 if user does no own any tasks then display a message saying no tasks
+* nothing really
+
+***
+
+## 7. View my assigned tasks
+
+`Participators:` Provider
+
+`Goal:` Display a list of tasks assigned to Provider
+
+`Trigger:` Provider taps 'view my assigned tasks' button
+
+`Precondition:` Provider logged in
+
+`Postcondition:` Provider directed to a page with a list of currently assigned tasks to the Provider
+
+`Basic flow:`
+1. Provider taps 'view my assigned tasks'
+2. System provides a list of tasks that are assigned to Provider
+
+`Exceptions:`
+* 1. If Provider has no assigned tasks
+* 1.1 System displays no assigned tasks
+
+***
+
+## 7. View my requested tasks
+
+`Participators:` User
+
+`Goal:` Display a list of tasks requested by User
+
+`Trigger:` User taps 'view my requested tasks' button
+
+`Precondition:` User is logged in
+
+`Postcondition:` User is directed to a page with a list of currently requested tasks by the User
+
+`Basic flow:`
+1. User taps 'view my requested tasks'
+2. System provides a list of tasks that are requested by User
+
+`Exceptions:`
+* If User has no requested tasks
+* System displays message saying no requested tasks
 
 ***
 
@@ -455,28 +503,6 @@ none
 
 `Exceptions:`
 * If user does not have any bids then display a message saying so
-
-***
-
-## 7. View my assigned tasks
-
-`Participators:` Provider
-
-`Goal:` Display a list of tasks assigned to Provider
-
-`Trigger:` Provider taps 'view my assigned tasks' button
-
-`Precondition:` Provider logged in
-
-`Postcondition:` Provider directed to a page with a list of currently assigned tasks to the Provider
-
-`Basic flow:`
-1. Provider taps 'view my assigned tasks'
-2. System provides a list of tasks that are assigned to Provider
-
-`Exceptions:`
-* 1. If Provider has no assigned tasks
-* 1.1 System displays no assigned tasks
 
 ***
 
