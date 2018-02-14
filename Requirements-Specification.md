@@ -1,15 +1,15 @@
 ***
 # Task management
 ## 1. List all tasks
-`Participators:` user
+`Participators:` User
 
-`Goal:` user sees a list of all the tasks
+`Goal:` User sees a list of all the tasks
 
-`Trigger:` user goes to tasks list page
+`Trigger:` User goes to tasks list page
 
-`Precondition:` user is logged in
+`Precondition:` User is logged in
 
-`Postcondition:` the tasks are listed in order
+`Postcondition:` The tasks are listed in order
 
 `Basic flow:` 
 1. User arrives at tasks list page
@@ -24,15 +24,15 @@ If there are no tasks, display a message saying no tasks
 
 ## 2. Search for task
 
-`Participators:` user
+`Participators:` User
 
-`Goal:` user sees a list of all the tasks that fulfill the search condition
+`Goal:` User sees a list of all the tasks that fulfill the search condition
 
-`Trigger:` user provides search conditions and selects search
+`Trigger:` User provides search conditions and selects search
 
-`Precondition:` user is at the all task list page
+`Precondition:` User is at the all task list page
 
-`Postcondition:` the tasks fulfilling the search condition are listed in order
+`Postcondition:` The tasks fulfilling the search condition are listed in order
 
 `Basic flow:` 
 1. User enters search conditions and selects search
@@ -49,11 +49,11 @@ If there are no tasks fulfilling search condition, display a message saying so
 
 `Participators:` Requester
 
-`Goal:` advertise task to bidders
+`Goal:` Advertise task to bidders
 
 `Trigger:` Requester taps 'add task' button
 
-`Precondition:` no precondition
+`Precondition:` nothing really
 
 `Postcondition:` On success, the described task is advertised to bidders to bid on
 
