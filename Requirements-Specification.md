@@ -1,5 +1,5 @@
 ***
-### Task management
+# Task management
 ## 1. List all tasks
 `Participators:` user
 
@@ -17,7 +17,8 @@
 3. System lists all tasks in order
 
 `Exceptions:`
-3 If there are no tasks, display a message saying no tasks
+
+If there are no tasks, display a message saying no tasks
 
 ***
 
@@ -39,7 +40,8 @@
 3. System lists all tasks in order
 
 `Exceptions:`
-3 If there are no tasks fulfilling search condition, display a message saying so
+
+If there are no tasks fulfilling search condition, display a message saying so
 
 ***
 
@@ -85,6 +87,7 @@ If any required fields are not filled out, throw an error, require the requester
 3. System deletes task from database
 
 `Exceptions:`
+
 If task is currently assigned then prompt saying task cannot be deleted
 If Requester clicks 'cancel' task is not deleted
 
@@ -110,6 +113,7 @@ If Requester clicks 'cancel' task is not deleted
 4. System updates the corresponding record in the database
 
 `Exceptions:`
+
 Requester clicks 'cancel', system should not apply any changes made
 Requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
 If task is currently assigned then task cannot be edited
@@ -158,6 +162,7 @@ nothing really
 2. System provides a list of tasks that are assigned to Provider
 
 `Exceptions:`
+
 If Provider has no assigned tasks, system displays no assigned tasks
 
 ***
@@ -179,6 +184,7 @@ If Provider has no assigned tasks, system displays no assigned tasks
 2. System provides a list of tasks that are requested by User
 
 `Exceptions:`
+
 If User has no requested tasks, system displays message saying no requested tasks
 
 ***
@@ -246,11 +252,12 @@ nothing really
 4. System attaches the selected photographs and their thumbnails are displayed in the details of the task
 
 `Exceptions:`
+
 If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
 Requester can only attach 9 photos
 
 ***
-### User profile management
+# User profile management
 ## 12. View other profiles
 
 `Participators:` User, target user
@@ -268,6 +275,7 @@ Requester can only attach 9 photos
 2. User is directed to target user's profile page
 
 `Exceptions:`
+
 If target user's account no longer exists, raise an error saying so
 
 ***
@@ -292,6 +300,7 @@ If target user's account no longer exists, raise an error saying so
 5. System updates their profile with with database
 
 `Exceptions:`
+
 If some fields are incorrectly filled, an error message is displayed
 
 ***
@@ -316,6 +325,7 @@ If some fields are incorrectly filled, an error message is displayed
 5. System logs user in
 
 `Exceptions:`
+
 If user does not fill out all required info
 System throws an error telling the user to fill out required info
 If user inserts unallowed characters/too many characters in text boxes
@@ -343,6 +353,7 @@ System throws an error telling user to make changes
 4. System directs user to the main page
 
 `Exceptions:`
+
 If there is no account with the provided login information
 System displays an error
 System stays at login page 
@@ -370,7 +381,7 @@ System stays at login page
 
 
 ***
-### Bid management
+# Bid management
 ## 17. Bid/rebid on task
 
 `Participators:` Provider
@@ -390,6 +401,7 @@ System stays at login page
 4. System places bid on task
 
 `Exceptions:`
+
 Provider bids a negative value, system should throw an error telling them to change it
 
 ***
@@ -411,6 +423,7 @@ Provider bids a negative value, system should throw an error telling them to cha
 2. System directs Provider is directed to a page with a list with their bids on tasks
 
 `Exceptions:`
+
 If user does not have any bids then display a message saying so
 
 ***
@@ -432,6 +445,7 @@ If user does not have any bids then display a message saying so
 2. System sends notification to the Provider's device
 
 `Exceptions:`
+
 If Provider disables notifications then no notifications is sent to Provider's device
 
 ***
@@ -475,10 +489,11 @@ If Provider disables notifications then no notifications is sent to Provider's d
 2. System deletes bid 
 
 `Exceptions:`
+
 If there are no other bidders then the task status changes back to requested
 
 ***
-### Review management
+# Review management
 ## 22. Write Review for target user 
 
 `Participators:`
@@ -543,7 +558,7 @@ If there are no other bidders then the task status changes back to requested
 
 
 ***
-### Misc.
+# Misc.
 ## 25. View geolocation details of a task
 
 `Participators:` User
@@ -562,6 +577,7 @@ If there are no other bidders then the task status changes back to requested
 3. System displays full sized map with pin(s) 
 
 `Exceptions:`
+
 If there is no location details about a task then no minimap is displayed
 If user has location services on then also have an indicator of the user's location
 
@@ -611,7 +627,7 @@ If user has location services on then also have an indicator of the user's locat
 
 ***
 
-### drafts
+# drafts
 ## . View photograph
 
 `Participators:` Requester or Provider
@@ -699,11 +715,6 @@ System displays 'no bids' message of some sort
 none
 
 ***
-
-
-
-
-
 
 ##  temp
 
