@@ -28,7 +28,7 @@
 20. accept a bid on my task    5.6.1
 21. decline a task provider's bid    5.7.1
 
-## review management 
+## Review management 
 
 22. write a review for target user
 23. view reviews of target user
