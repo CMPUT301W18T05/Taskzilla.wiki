@@ -182,9 +182,10 @@
 4. System adds profile to database
 
 `Exceptions:`
-* 4. User doesn't fill out all required info, system should throw an error telling them to fill it in
-* 4. User inserts invalid characters/too many characters in text boxes, system should throw an error 
-     telling them to make changes
+* 4.0 User doesn't fill out all required info
+* 4.1 System throws an error telling the user to fill it in
+* 4.0 User inserts invalid characters/too many characters in text boxes
+* 4.1 System throws an error telling user to make changes
 
 ***
 
