@@ -12,7 +12,7 @@ Team:
 # Project Meetings
 
 * [Project Problem Description](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Project-Problem-Description)
-* [Meeting times](
+* [Meeting times](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Group-meetings)
 
 ## Project Part 2
 
