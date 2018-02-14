@@ -9,7 +9,7 @@ Team:
 * Micheal Nguyen (Micheal-Nguyen)
 * Wyatt Praharenka (wyattp)
 
-# Project Meetings
+# Project Details
 
 * [Project Problem Description](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Project-Problem-Description)
 * [Appendix Uses Cases](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Appendix---Use-Cases)
