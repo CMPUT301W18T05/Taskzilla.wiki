@@ -348,7 +348,7 @@
 3. System changes task status to assigned
 
 `Exceptions:`
-* None
+* 
 
 ***
 
@@ -404,7 +404,7 @@
 
 `Precondition:` Task exists
 
-`Postcondition:` If possible, app lists the bids on a task in ascending order
+`Postcondition:` System lists the bids on a task 
 
 `Basic flow:`
 1. User clicks to view a task
@@ -418,41 +418,40 @@
 
 ## 28. Map of tasks
 
-`Participators:` Task Provider (Primary)
+`Participators:` User
 
-`Goal:` Task providers finds nearby tasks
+`Goal:` User sees map of nearby tasks
 
 `Trigger:` User presses on a map/nearby tasks button
 
-`Precondition:` User has location services enabled on their device or has knowledge of their current location
+`Precondition:` None
 
-`Postcondition:` User is greeted with a 5km map of their area and nearby tasks they can bid on
+`Postcondition:` User is greeted with a 5km map of their area and nearby tasks
 
 `Basic flow:`
 1. Task provider clicks Map/Nearby tasks button
-2. System obtains the users location and displays an interactive map with all nearby tasks
+2. System obtains displays an interactive map with all nearby tasks
 
 `Exceptions:`
-* 2 If location can not be obtained from Task Provider’s device
-* 2.1 System prompts user to enter their current location
+none
 
 ***
 
 ## 19. View my bids
 
-`Participators:` User
+`Participators:` Provider
 
-`Goal:` User sees their bids on tasks
+`Goal:` Provider sees their bids on tasks
 
-`Trigger:` User selects to view their bids 
+`Trigger:` Provider selects to view their bids 
 
 `Precondition:` None
 
-`Postcondition:` User is directed to a page with a list with user's bids on tasks
+`Postcondition:` Provider is directed to a page with a list with their bids on tasks
 
 `Basic flow:`
-1. User selects to view their bids 
-2. User is directed to a page with a list with user's bids on tasks
+1. Provider selects to view their bids 
+2. System directs Provider is directed to a page with a list with their bids on tasks
 
 `Exceptions:`
 * If user does not have any bids then display a message saying so
@@ -461,73 +460,51 @@
 
 ## 7. View my assigned tasks
 
-`Participators: task provider`
+`Participators:` Provider
 
-`Goal: display a list of tasks assigned to this task provider`
+`Goal:` Display a list of tasks assigned to Provider
 
-`Trigger: task provider taps 'view my tasks' button`
+`Trigger:` Provider taps 'view my assigned tasks' button
 
-`Precondition: task provider logged in`
+`Precondition:` Provider logged in
 
-`Postcondition: list of currently assigned tasks displayed to the task provider`
+`Postcondition:` Provider directed to a page with a list of currently assigned tasks to the Provider
 
 `Basic flow:`
-1. task provider taps 'view my assigned tasks'
-2. system provides a list of tasks that are assigned to this task provider
+1. Provider taps 'view my assigned tasks'
+2. System provides a list of tasks that are assigned to Provider
 
 `Exceptions:`
-* 1. task provider has no assigned tasks
-* 1.1 system displays no assigned tasks
+* 1. If Provider has no assigned tasks
+* 1.1 System displays no assigned tasks
 
 ***
 
 ## 22. View geolocation details of a task
 
-`Participators:` Task Requester, Task Provider
+`Participators:` User
 
-`Goal:` Task Requester or Task Provider can view a task location details on a full sized map
+`Goal:` User can view a task location details on a full sized map
 
-`Trigger:` Task Requester or Task Provider taps on the minimap 
+`Trigger:` User taps on the minimap 
 
-`Precondition:` Task Requester or Task Provider are viewing all details for a given task, There is a geolocation added to the task
+`Precondition:` User are viewing details for a given task, there is geolocation details added to the task
 
-`Postcondition:` A full sized map with a pin dropped at the task location is displayed
+`Postcondition:` A full sized map with a pin(s) dropped at the task location is displayed
 
 `Basic flow:`
-1. Task Requester or Task Provider taps on the minimap
+1. User taps on the minimap
 2. System retrieves location details about task
-3. System displays full sized map 
+3. System displays full sized map with pin(s) 
 
 `Exceptions:`
-* 1 if there is no location details about a task then no minimap is displayed
-* 3 if user has location services on then also have an indicator of the user's location
+* 1 If there is no location details about a task then no minimap is displayed
+* 3 If user has location services on then also have an indicator of the user's location
 
 ***
 
-## . Task Completed
 
-`Participators:` Task Requester
-
-`Goal:` Task Requester can mark a task as complete when the task provider is finished with the task
-
-`Trigger:` Mark as complete button is clicked
-
-`Precondition:` Task requester must currently have an incomplete task that they requested
-
-`Postcondition:` Incomplete task is marked as completed
-
-`Basic flow:`
-1. Task Requester navigates to their open 
-2. ...
-3. ...
-
-`Exceptions:`
-* ...
-* ...
-
-***
-
-## 25. Task Incomplete
+##  temp
 
 `Participators:`
 
