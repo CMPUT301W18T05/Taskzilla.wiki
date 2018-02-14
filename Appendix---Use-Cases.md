@@ -23,26 +23,25 @@
 ## Bid management
 
 17. bid/rebid on task    5.1.1
-18. change minimum bid for my task
-19. view my bids     5.2.1
-20. user notified when someone bids on their tasks    5.3.1
-21. accept a bid on my task    5.6.1
-22. decline a task provider's bid    5.7.1
+18. view my bids     5.2.1
+19. user notified when someone bids on their tasks    5.3.1
+20. accept a bid on my task    5.6.1
+21. decline a task provider's bid    5.7.1
 
 ## review management 
 
-23. write a review for target user
-24. view reviews of target user
-25. view own reviews
+22. write a review for target user
+23. view reviews of target user
+24. view own reviews
  
 ## Misc
-27. view geo location details of task    10.1.1   10.2.1
-28. view map of tasks    10.3.1
-29. compress incoming photos greater than max size to max size    9.3.1
-30. attach photo to task details
+25. view geo location details of task    10.1.1   10.2.1
+26. view map of tasks    10.3.1
+27. compress incoming photos greater than max size to max size    9.3.1
+28. attach photo to task details
 
 ## add later?
-
+* change minimum bid for my task
 * view other user's tasks
 * delete reviews
 * retract bid
