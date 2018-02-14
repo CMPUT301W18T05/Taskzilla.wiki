@@ -17,7 +17,7 @@
 3. System lists all tasks in order
 
 `Exceptions:`
-* 3 If there are no tasks, display a message saying no tasks
+3 If there are no tasks, display a message saying no tasks
 
 ***
 
@@ -39,81 +39,80 @@
 3. System lists all tasks in order
 
 `Exceptions:`
-* 3 If there are no tasks fulfilling search condition, display a message saying so
+3 If there are no tasks fulfilling search condition, display a message saying so
 
 ***
 
 ## 3. Add task
 
-`Participators:` task requester
+`Participators:` Requester
 
 `Goal:` advertise task to bidders
 
-`Trigger:` task requester taps 'add task' button
+`Trigger:` Requester taps 'add task' button
 
 `Precondition:` no precondition
 
 `Postcondition:` On success, the described task is advertised to bidders to bid on
 
 `Basic flow:`
-1. Task requester taps 'add task' button.
-2. System prompts task requester for details about task.
-3. Task requester fills details appropriately.
-3. Task requester finalizes advertisement.
+1. Requester taps 'add task' button.
+2. System prompts Requester for details about task.
+3. Requester fills details appropriately.
+3. Requester finalizes advertisement.
 4. System adds the task to its database to display to bidders with initial status: requested.
 
 `Exceptions:`
-* If title is not filled out, throw an error, require the requester to fill out title.
-* If the description is not filled out, throw an error, require the requester to fill out the description.
+If any required fields are not filled out, throw an error, require the requester to fill out required fields
 
 ***
 
 ## 4. Delete task
 
-`Participators:` Task requester
+`Participators:` Requester
 
 `Goal:` Delete task
 
-`Trigger:` Task requester clicks delete button
+`Trigger:` Requester clicks delete button
 
 `Precondition:` Task exists, task is not assigned
 
-`Postcondition:` Task owned by the task requester is deleted
+`Postcondition:` Task owned by the Requester is deleted
 
 `Basic flow:`
-1. Task requester clicks delete button on task they own
-2. System prompts task requester asking if they're sure
+1. Requester clicks delete button on task they own
+2. System prompts Requester asking if they're sure
 3. System deletes task from database
 
 `Exceptions:`
-* 1 If task is currently assigned then prompt saying task cannot be deleted
-* 2 If task requester clicks 'cancel' task is not deleted
+If task is currently assigned then prompt saying task cannot be deleted
+If Requester clicks 'cancel' task is not deleted
 
 ***
 
 ## 5. Edit tasks
 
-`Participators:` Task requester
+`Participators:` Requester
 
 `Goal:` Change/edit task owned by requester
 
-`Trigger:` Task requester taps 'edit task' button
+`Trigger:` Requester taps 'edit task' button
 
 `Precondition:` Task is not assigned
 
 `Postcondition:` Task owned by requester is updated
 
 `Basic flow:`
-1. Task requester taps 'edit task'
+1. Requester taps 'edit task'
 2. System directs task requester to a new page with info to edit
-2. Task requester changes info related to the task
-3. Task requester finalizes updates
+2. Requester changes info related to the task
+3. Requester finalizes updates
 4. System updates the corresponding record in the database
 
 `Exceptions:`
-* Task requester clicks 'cancel', system should not apply any changes made
-* Task requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
-* 1 If task is currently assigned then task cannot be edited
+Requester clicks 'cancel', system should not apply any changes made
+Requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
+If task is currently assigned then task cannot be edited
 
 ***
 
@@ -124,10 +123,10 @@
 `Goal:` Change status of a task to requested/bidded/assigned/done when Provider, Requester changes something
 
 `Trigger:` A Provider withdraws a bid when there are no other bidders, 
-* Provider bids on a status: requested task
-* Requester accepts a Provider's bid
-* Requester sets the task status to done
-* Requester declines a provider's bid
+Provider bids on a status: requested task
+Requester accepts a Provider's bid
+Requester sets the task status to done
+Requester declines a provider's bid
 
 `Precondition:` Nothing really
 
@@ -138,7 +137,7 @@
 2. System changes task status appropriately
 
 `Exceptions:`
-* nothing really
+nothing really
 
 ***
 
@@ -159,8 +158,7 @@
 2. System provides a list of tasks that are assigned to Provider
 
 `Exceptions:`
-* 1. If Provider has no assigned tasks
-* 1.1 System displays no assigned tasks
+If Provider has no assigned tasks, system displays no assigned tasks
 
 ***
 
@@ -181,31 +179,29 @@
 2. System provides a list of tasks that are requested by User
 
 `Exceptions:`
-* If User has no requested tasks
-* System displays message saying no requested tasks
+If User has no requested tasks, system displays message saying no requested tasks
 
 ***
 
 ## 9. View selected task info
 
-`Participators:`
+`Participators:` User 
 
-`Goal:`
+`Goal:` User sees details of a task
 
-`Trigger:`
+`Trigger:` User selects to view more details of a task
 
-`Precondition:`
+`Precondition:` User can see the task preview 
 
-`Postcondition:`
+`Postcondition:` System directs the user to another page with details of the task 
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to view more details of a task
+2. System retrieves task data from database 
+3. System directs the user to another page with details of the task 
 
 `Exceptions:`
-* ...
-* ...
+nothing really
 
 ***
 
@@ -227,8 +223,7 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
+
 
 ***
 
@@ -236,23 +231,23 @@
 
 `Participators:` Requester
 
-`Goal:` Task Requester attaches one or more photographs to the details of the task
+`Goal:` Requester attaches one or more photographs to the details of the task
 
-`Trigger:` Task Requester chooses to attach photographs when editing/creating their task
+`Trigger:` Requester chooses to attach photographs when editing/creating their task
 
-`Precondition:` Task Requester is adding/editing a task 
+`Precondition:` Requester is adding/editing a task 
 
 `Postcondition:` Photographs are attached to the task details and can be viewed
 
 `Basic flow:`
-1. Task Requester selects the "Attach Photographs" option while editing their task
-2. System shows all of the photographs that are stored in the Task Requester's images folder
-3. Task Requester browses photographs and selects one or more to attach
+1. Requester selects the "Attach Photographs" option while editing their task
+2. System shows all of the photographs that are stored in the Requester's images folder
+3. Requester browses photographs and selects one or more to attach
 4. System attaches the selected photographs and their thumbnails are displayed in the details of the task
 
 `Exceptions:`
-* 3. If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
-* 3. Requester can only attach 9 photos
+If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
+Requester can only attach 9 photos
 
 ***
 ### User profile management
@@ -273,13 +268,13 @@
 2. User is directed to target user's profile page
 
 `Exceptions:`
-* If target user's account no longer exists, raise an error saying so
+If target user's account no longer exists, raise an error saying so
 
 ***
 
 ## 13. Edit profile
 
-`Participators:` Task Providers and Task Requesters
+`Participators:` User
 
 `Goal:` Let the user edit their profile info
 
@@ -297,8 +292,7 @@
 5. System updates their profile with with database
 
 `Exceptions:`
-* 5 If some fields are incorrectly filled
-* 5.1 An error message is displayed
+If some fields are incorrectly filled, an error message is displayed
 
 ***
 
@@ -322,10 +316,10 @@
 5. System logs user in
 
 `Exceptions:`
-* 4 If user does not fill out all required info
-* 4.1 System throws an error telling the user to fill out required info
-* 4 If user inserts unallowed characters/too many characters in text boxes
-* 4.2 System throws an error telling user to make changes
+If user does not fill out all required info
+System throws an error telling the user to fill out required info
+If user inserts unallowed characters/too many characters in text boxes
+System throws an error telling user to make changes
 
 ***
 
@@ -349,9 +343,9 @@
 4. System directs user to the main page
 
 `Exceptions:`
-* 5 If there is no account with the provided login information
-* 5.1 System displays an error
-* 5.2 System stays at login page 
+If there is no account with the provided login information
+System displays an error
+System stays at login page 
 
 ***
 
@@ -373,8 +367,7 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
+
 
 ***
 ### Bid management
@@ -382,7 +375,7 @@
 
 `Participators:` Provider
 
-`Goal:` A new bid is added to task under task Provider's name
+`Goal:` A new bid is added to task under Provider's name
 
 `Trigger:` Provider clicks on the 'bid' button in one of the task
 
@@ -397,7 +390,7 @@
 4. System places bid on task
 
 `Exceptions:`
-* 5. Provider bids a negative value, system should throw an error telling them to change it
+Provider bids a negative value, system should throw an error telling them to change it
 
 ***
 
@@ -418,7 +411,7 @@
 2. System directs Provider is directed to a page with a list with their bids on tasks
 
 `Exceptions:`
-* If user does not have any bids then display a message saying so
+If user does not have any bids then display a message saying so
 
 ***
 
@@ -439,7 +432,7 @@
 2. System sends notification to the Provider's device
 
 `Exceptions:`
-* 2 If Provider disables notifications then no notifications is sent to Provider's device
+If Provider disables notifications then no notifications is sent to Provider's device
 
 ***
 
@@ -451,17 +444,17 @@
 
 `Trigger:` Requester clicks accept bid button
 
-`Precondition:` A Provider has a bid on the task requested
+`Precondition:` A Provider has a bid on the Requested
 
 `Postcondition:` Close bidding on the task and change status of task to assigned
 
 `Basic flow:`
-1. Task requester clicks accept bid button
+1. Requester clicks accept bid button
 2. System prompts Requester to review details and verify if they are certain
 3. System changes task status to assigned
 
 `Exceptions:`
-* 
+
 
 ***
 
@@ -473,16 +466,16 @@
 
 `Trigger:` Requester clicks decline bid button
 
-`Precondition:` A Provider has a bid on the task requested
+`Precondition:` A Provider has a bid on the Requested
 
 `Postcondition:` Kick the Provider out of bidding and delete bid
 
 `Basic flow:`
-1. Task provider clicks decline bid button
+1. Provider clicks decline bid button
 2. System deletes bid 
 
 `Exceptions:`
-* If there are no other bidders then the task status changes back to requested
+If there are no other bidders then the task status changes back to requested
 
 ***
 ### Review management
@@ -504,8 +497,7 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
+
 
 ***
 
@@ -527,8 +519,6 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
 
 ***
 
@@ -550,8 +540,7 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
+
 
 ***
 ### Misc.
@@ -573,8 +562,8 @@
 3. System displays full sized map with pin(s) 
 
 `Exceptions:`
-* 1 If there is no location details about a task then no minimap is displayed
-* 3 If user has location services on then also have an indicator of the user's location
+If there is no location details about a task then no minimap is displayed
+If user has location services on then also have an indicator of the user's location
 
 ***
 
@@ -596,8 +585,7 @@
 3. ...
 
 `Exceptions:`
-* ...
-* ...
+
 
 ***
 
@@ -619,8 +607,7 @@
 3. 
 
 `Exceptions:`
-* 
-* 
+
 
 ***
 
@@ -642,7 +629,6 @@
 2. The full sized photograph is displayed
 
 `Exceptions:`
-* ...
 
 
 ***
@@ -660,14 +646,13 @@
 `Postcondition:` The specified location is added to the details of the task
 
 `Basic flow:`
-1. Task Requester selects the "Add Location" option while editing their task
-2. System displays a map centered on the Task Requester's current location
-3. Task Requester scrolls through the map and selects a location
+1. Requester selects the "Add Location" option while editing their task
+2. System displays a map centered on the Requester's current location
+3. Requester scrolls through the map and selects a location
 4. System adds a minimap centered around the selected location to the details of the task
 
 `Exceptions:`
-* ...
-* ...
+nothing really
 
 ***
 
@@ -689,8 +674,8 @@
 2. System lists the bids on a task
 
 `Exceptions:`
-* 2 If no bids on the task
-* 2.1 System displays 'no bids' message of some sort
+If no bids on the task
+System displays 'no bids' message of some sort
 
 ***
 
@@ -707,7 +692,7 @@
 `Postcondition:` User is greeted with a 5km map of their area and nearby tasks
 
 `Basic flow:`
-1. Task provider clicks Map/Nearby tasks button
+1. Provider clicks Map/Nearby tasks button
 2. System obtains displays an interactive map with all nearby tasks
 
 `Exceptions:`
