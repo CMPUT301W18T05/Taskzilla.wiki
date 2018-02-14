@@ -185,35 +185,119 @@
 
 ***
 
+## 9. View selected task info
 
+`Participators:`
 
+`Goal:`
 
+`Trigger:`
 
+`Precondition:`
 
-
-## 15. User login
-
-`Participators:` User
-
-`Goal:` Let the user log into their account
-
-`Trigger:` Login button is clicked
-
-`Precondition:` User has an account, login info provided, user is at the main login page
-
-`Postcondition:` User is logged in to their account and their information loaded
+`Postcondition:`
 
 `Basic flow:`
-
-1. User fills in login info
-2. User clicks on the login button
-3. System verifies user login info with database
-4. System directs user to the main page
+1. ...
+2. ...
+3. ...
 
 `Exceptions:`
-* 5 If there is no account with the provided login information
-* 5.1 System displays an error
-* 5.2 System stays at login page 
+* ...
+* ...
+
+***
+
+##  10. Offline task management
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+## 11. Attach photograph
+
+`Participators:` Requester
+
+`Goal:` Task Requester attaches one or more photographs to the details of the task
+
+`Trigger:` Task Requester chooses to attach photographs when editing/creating their task
+
+`Precondition:` Task Requester has added a task, Each photograph is under 65536 bytes in size
+
+`Postcondition:` Photographs are attached to the task and can be viewed
+
+`Basic flow:`
+1. Task Requester selects the "Attach Photographs" option while editing their task
+2. System shows all of the photographs that are stored in the Task Requester's images folder
+3. Task Requester browses photographs and selects one or more to attach
+4. System attaches the selected photographs and their thumbnails are displayed in the details of the task
+
+`Exceptions:`
+* 3. If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
+* 3. Requester can only attach 9 photos
+
+***
+
+## 12. View other profiles
+
+`Participators:` User, target user
+
+`Goal:` User sees target user's profile details
+
+`Trigger:` User selects to view target user's profile
+
+`Precondition:` Target user's profile exists
+
+`Postcondition:` User is directed to target user's profile page
+
+`Basic flow:`
+1. User selects to view target user's profile
+2. User is directed to target user's profile page
+
+`Exceptions:`
+* If target user's account no longer exists, raise an error saying so
+
+***
+
+## 13. Edit profile
+
+`Participators:` Task Providers and Task Requesters
+
+`Goal:` Let the user edit their profile info
+
+`Trigger:` Edit profile button is clicked
+
+`Precondition:` User must have an existing profile and be logged in
+
+`Postcondition:` User’s profile info is edited
+
+`Basic flow:`
+1. User clicks on the edit profile button
+2. System navigates the user the edit profile page
+3. User edits the fields they wish to change
+4. User clicks on a button to finalized their updates
+5. System updates their profile with with database
+
+`Exceptions:`
+* 5 If some fields are incorrectly filled
+* 5.1 An error message is displayed
 
 ***
 
@@ -244,99 +328,283 @@
 
 ***
 
-## 13. Edit profile
+## 15. User login
 
-`Participators:` Task Providers and Task Requesters
+`Participators:` User
 
-`Goal:` Let the user edit their profile info
+`Goal:` Let the user log into their account
 
-`Trigger:` Edit profile button is clicked
+`Trigger:` Login button is clicked
 
-`Precondition:` User must have an existing profile and be logged in
+`Precondition:` User has an account, login info provided, user is at the main login page
 
-`Postcondition:` User’s profile info is edited
+`Postcondition:` User is logged in to their account and their information loaded
 
 `Basic flow:`
-1. User clicks on the edit profile button
-2. System navigates the user the edit profile page
-3. User edits the fields they wish to change
-4. User clicks on a button to finalized their updates
-5. System updates their profile with with database
+
+1. User fills in login info
+2. User clicks on the login button
+3. System verifies user login info with database
+4. System directs user to the main page
 
 `Exceptions:`
-* 5 If some fields are incorrectly filled
-* 5.1 An error message is displayed
-
+* 5 If there is no account with the provided login information
+* 5.1 System displays an error
+* 5.2 System stays at login page 
 
 ***
 
-## 12. View other profiles
+##  16. View my profile
 
-`Participators:` User, target user
+`Participators:`
 
-`Goal:` User sees target user's profile details
+`Goal:`
 
-`Trigger:` User selects to view target user's profile
+`Trigger:`
 
-`Precondition:` Target user's profile exists
+`Precondition:`
 
-`Postcondition:` User is directed to target user's profile page
+`Postcondition:`
 
 `Basic flow:`
-1. User selects to view target user's profile
-2. User is directed to target user's profile page
+1. ...
+2. ...
+3. ...
 
 `Exceptions:`
-* If target user's account no longer exists, raise an error saying so
+* ...
+* ...
 
 ***
 
-## 17. Bid on task
+## 17. Bid/rebid on task
 
-`Participators:` Task provider
+`Participators:` Provider
 
-`Goal:` A new bid is added to task under task provider's name
+`Goal:` A new bid is added to task under task Provider's name
 
-`Trigger:` Task provider clicks on the 'bid' button in one of the task
+`Trigger:` Provider clicks on the 'bid' button in one of the task
 
 `Precondition:` The task status is requested or bidded
 
 `Postcondition:` Bid has been placed on the task
 
 `Basic flow:`
-1. Task provider taps 'bid' on a task
-2. System prompts task provider to place a bid and a comment
-3. Task provider fills details appropriately
+1. Provider taps 'bid' on a task
+2. System prompts Provider to place a bid and a comment
+3. Provider fills details appropriately
 4. System places bid on task
 
 `Exceptions:`
-* 5. Task provider bids a negative value, system should throw an error telling them to change it
+* 5. Provider bids a negative value, system should throw an error telling them to change it
 
 ***
 
-## 30. Attach photograph
+## 18. View my bids
+
+`Participators:` Provider
+
+`Goal:` Provider sees their bids on tasks
+
+`Trigger:` Provider selects to view their bids 
+
+`Precondition:` None
+
+`Postcondition:` Provider is directed to a page with a list with their bids on tasks
+
+`Basic flow:`
+1. Provider selects to view their bids 
+2. System directs Provider is directed to a page with a list with their bids on tasks
+
+`Exceptions:`
+* If user does not have any bids then display a message saying so
+
+***
+
+## 19. Notify bid accepted
+
+`Participators:` Provider
+
+`Goal:` Notify the Provider that their bid has been accepted by the Requester
+
+`Trigger:` Requester accepts the Providers bid
+
+`Precondition:` Provider has bid on the task
+
+`Postcondition:` Notification on the Provider's device that the bid has been accepted
+
+`Basic flow:`
+1. Requester accepts Provider's bid
+2. System sends notification to the Provider's device
+
+`Exceptions:`
+* 2 If Provider disables notifications then no notifications is sent to Provider's device
+
+***
+
+## 20. Accept bid on my task
 
 `Participators:` Requester
 
-`Goal:` Task Requester attaches one or more photographs to the details of the task
+`Goal:` Accept the bid of a Provider
 
-`Trigger:` Task Requester chooses to attach photographs when editing/creating their task
+`Trigger:` Requester clicks accept bid button
 
-`Precondition:` Task Requester has added a task, Each photograph is under 65536 bytes in size
+`Precondition:` A Provider has a bid on the task requested
 
-`Postcondition:` Photographs are attached to the task and can be viewed
+`Postcondition:` Close bidding on the task and change status of task to assigned
 
 `Basic flow:`
-1. Task Requester selects the "Attach Photographs" option while editing their task
-2. System shows all of the photographs that are stored in the Task Requester's images folder
-3. Task Requester browses photographs and selects one or more to attach
-4. System attaches the selected photographs and their thumbnails are displayed in the details of the task
+1. Task requester clicks accept bid button
+2. System prompts Requester to review details and verify if they are certain
+3. System changes task status to assigned
 
 `Exceptions:`
-* 3. If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
-* 3. Requester can only attach 9 photos
+* 
 
 ***
+
+## 21. Decline bid on my task
+
+`Participators:` Requester
+
+`Goal:` Decline bid of a Provider
+
+`Trigger:` Requester clicks decline bid button
+
+`Precondition:` A Provider has a bid on the task requested
+
+`Postcondition:` Kick the Provider out of bidding and delete bid
+
+`Basic flow:`
+1. Task provider clicks decline bid button
+2. System deletes bid 
+
+`Exceptions:`
+* If there are no other bidders then the task status changes back to requested
+
+***
+
+## 22. Write Review for target user 
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+## 23. View reviews of target user 
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+## 24. View my reviews
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+## 25. View geolocation details of a task
+
+`Participators:` User
+
+`Goal:` User can view a task location details on a full sized map
+
+`Trigger:` User taps on the minimap 
+
+`Precondition:` User are viewing details for a given task, there is geolocation details added to the task
+
+`Postcondition:` A full sized map with a pin(s) dropped at the task location is displayed
+
+`Basic flow:`
+1. User taps on the minimap
+2. System retrieves location details about task
+3. System displays full sized map with pin(s) 
+
+`Exceptions:`
+* 1 If there is no location details about a task then no minimap is displayed
+* 3 If user has location services on then also have an indicator of the user's location
+
+***
+
+##  26. View map of tasks
+
+`Participators:`
+
+`Goal:`
+
+`Trigger:`
+
+`Precondition:`
+
+`Postcondition:`
+
+`Basic flow:`
+1. ...
+2. ...
+3. ...
+
+`Exceptions:`
+* ...
+* ...
+
+***
+
+
+### drafts
+
+
+
 
 ## . View photograph
 
@@ -384,69 +652,6 @@
 
 ***
 
-## 21. Accept bid
-
-`Participators:` Requester
-
-`Goal:` Accept the bid of a Provider
-
-`Trigger:` Requester clicks accept bid button
-
-`Precondition:` A Provider has a bid on the task requested
-
-`Postcondition:` Close bidding on the task and change status of task to assigned
-
-`Basic flow:`
-1. Task requester clicks accept bid button
-2. System prompts Requester to review details and verify if they are certain
-3. System changes task status to assigned
-
-`Exceptions:`
-* 
-
-***
-
-## 20. Notify bid accepted
-
-`Participators:` Provider
-
-`Goal:` Notify the Provider that their bid has been accepted by the Requester
-
-`Trigger:` Requester accepts the Providers bid
-
-`Precondition:` Provider has bid on the task
-
-`Postcondition:` Notification on the Provider's device that the bid has been accepted
-
-`Basic flow:`
-1. Requester accepts Provider's bid
-2. System sends notification to the Provider's device
-
-`Exceptions:`
-* 2 If Provider disables notifications then no notifications is sent to Provider's device
-
-***
-
-## 22. Decline bid
-
-`Participators:` Requester
-
-`Goal:` Decline bid of a Provider
-
-`Trigger:` Requester clicks decline bid button
-
-`Precondition:` A Provider has a bid on the task requested
-
-`Postcondition:` Kick the Provider out of bidding and delete bid
-
-`Basic flow:`
-1. Task provider clicks decline bid button
-2. System deletes bid 
-
-`Exceptions:`
-* If there are no other bidders then the task status changes back to requested
-
-***
 
 ## . View bids on task
 
@@ -491,49 +696,9 @@ none
 
 ***
 
-## 19. View my bids
 
-`Participators:` Provider
 
-`Goal:` Provider sees their bids on tasks
 
-`Trigger:` Provider selects to view their bids 
-
-`Precondition:` None
-
-`Postcondition:` Provider is directed to a page with a list with their bids on tasks
-
-`Basic flow:`
-1. Provider selects to view their bids 
-2. System directs Provider is directed to a page with a list with their bids on tasks
-
-`Exceptions:`
-* If user does not have any bids then display a message saying so
-
-***
-
-## 22. View geolocation details of a task
-
-`Participators:` User
-
-`Goal:` User can view a task location details on a full sized map
-
-`Trigger:` User taps on the minimap 
-
-`Precondition:` User are viewing details for a given task, there is geolocation details added to the task
-
-`Postcondition:` A full sized map with a pin(s) dropped at the task location is displayed
-
-`Basic flow:`
-1. User taps on the minimap
-2. System retrieves location details about task
-3. System displays full sized map with pin(s) 
-
-`Exceptions:`
-* 1 If there is no location details about a task then no minimap is displayed
-* 3 If user has location services on then also have an indicator of the user's location
-
-***
 
 
 ##  temp
