@@ -11,4 +11,6 @@ Word | Definition
 **[Thumbnail](https://en.oxforddictionaries.com/definition/thumbnail)** | Description.
 **[User](http://www.businessdictionary.com/definition/user.html)** | An individual that uses the application. 
 
-## **Information Sources**
+# **Information Sources**
+
+
