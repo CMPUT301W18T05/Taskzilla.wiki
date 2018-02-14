@@ -8,9 +8,17 @@ Word | Definition
 **[Target User](https://en.oxforddictionaries.com/definition/target)** | Another user.
 **[Task](https://www.merriam-webster.com/dictionary/task)** | Work to be done. 
 **[Task status](http://www.dictionary.com/browse/status)** | The current state the task is in.
-**[Thumbnail](https://en.oxforddictionaries.com/definition/thumbnail)** | Description.
+**[Thumbnail](https://en.oxforddictionaries.com/definition/thumbnail)** | Miniature photograph.
 **[User](http://www.businessdictionary.com/definition/user.html)** | An individual that uses the application. 
 
 # **Information Sources**
+
+## *Informational References*
+
+
+## *Similar Products*
+1. [Amazon](https://www.amazon.ca/)
+2. [Ebay](https://www.ebay.ca/)
+3. [Kijiji](https://www.kijiji.ca/)
 
 
