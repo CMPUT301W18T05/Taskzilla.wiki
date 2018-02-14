@@ -8,3 +8,4 @@
 * Start and finished Glossary and Information sources
 * Start and finished User Interface Mockup and Storyboard
 * Start and finished Release Planning
+* Created Homepage
