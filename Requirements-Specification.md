@@ -405,7 +405,7 @@
 
 `Basic flow:`
 1. User clicks to view a task
-2. App lists the bids on a task
+2. System lists the bids on a task
 
 `Exceptions:`
 * 2 If no bids on the task
