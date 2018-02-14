@@ -37,11 +37,12 @@
 27. view geo location details of task    10.1.1   10.2.1
 28. view map of tasks    10.3.1
 29. compress incoming photos greater than max size to max size    9.3.1
+30. attach photo to task details
+
 
 
 ## add later?
 * view other user's tasks
 * delete reviews
 * retract bid
-* attach photo
 * after bid duration ended, task requester decides who gets to do their task
