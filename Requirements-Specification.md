@@ -500,43 +500,20 @@
 
 ***
 
-## 23. View map of tasks
-
-`Participators:`
-
-`Goal:`
-
-`Trigger:`
-
-`Precondition:`
-
-`Postcondition:`
-
-`Basic flow:`
-1. ...
-2. ...
-3. ...
-
-`Exceptions:`
-* ...
-* ...
-
-***
-
 ## 24. Task Completed
 
-`Participators:`
+`Participators:` Task Requester
 
-`Goal:`
+`Goal:` Task Requester can mark a task as complete when the task provider is finished with the task
 
-`Trigger:`
+`Trigger:` Mark as complete button is clicked
 
-`Precondition:`
+`Precondition:` Task requester must currently have an incomplete task that they requested
 
-`Postcondition:`
+`Postcondition:` Incomplete task is marked as completed
 
 `Basic flow:`
-1. ...
+1. Task Requester navigates to their open 
 2. ...
 3. ...
 
