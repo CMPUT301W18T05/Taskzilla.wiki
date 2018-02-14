@@ -213,23 +213,24 @@ nothing really
 
 ##  10. Offline task management
 
-`Participators:`
+`Participators:` User 
 
-`Goal:`
+`Goal:` User can create/edit/delete/bid/accept bids and tasks while offline and once user is online the database is updated
 
-`Trigger:`
+`Trigger:` When user is offline and create/edit/delete/bid/accept bids and tasks and goes online
 
-`Precondition:`
+`Precondition:` the bids and tasks the user edits are valid and exists 
 
-`Postcondition:`
+`Postcondition:` the tasks and bids the user edited are updated in the database 
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User is offline
+2. User create/edit/delete/bid/accept bids and tasks
+3. User goes online
+4. System updates database with everything that was changed
 
 `Exceptions:`
-
+If user used some underhand methods while offline then throw a warning
 
 ***
 
@@ -362,23 +363,23 @@ System stays at login page
 
 ##  16. View my profile
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` User is directed to their profile page
 
-`Trigger:`
+`Trigger:` User selects to view their profile
 
-`Precondition:`
+`Precondition:` User is logged in
 
-`Postcondition:`
+`Postcondition:` System directs user to their profile page 
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to view their profile
+2. System retrieves details about user from database 
+3. System directs user to a new page with user's profile details
 
 `Exceptions:`
-
+nothing really
 
 ***
 # Bid management
@@ -468,7 +469,7 @@ If Provider disables notifications then no notifications is sent to Provider's d
 3. System changes task status to assigned
 
 `Exceptions:`
-
+nothing really
 
 ***
 
@@ -496,63 +497,66 @@ If there are no other bidders then the task status changes back to requested
 # Review management
 ## 22. Write Review for target user 
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` User creates a review for the target user 
 
-`Trigger:`
+`Trigger:` User selects to create a review for target user 
 
-`Precondition:`
+`Precondition:` nothing really
 
-`Postcondition:`
+`Postcondition:` A new review is added to the database under the user and target user's name
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to create a review for target user 
+2. System directs user to a new page where they can write a review for target user
+3. User types in review data and selects confirm
+4. System stores the review under the user and target user's name
 
 `Exceptions:`
-
+User can select if the review is for the target user as a Requester or Provider
+If required fields are not filled out, throw an message telling the user to fill them out 
 
 ***
 
 ## 23. View reviews of target user 
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` User sees list of review for target user
 
-`Trigger:`
+`Trigger:` User selects to see reviews for target user 
 
-`Precondition:`
+`Precondition:` Nothing really
 
-`Postcondition:`
+`Postcondition:` User is directed to a page with a list of reviews for target user
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to see details of review for target user 
+2. System retrieves all reviews of target user from database
+3. System directs user to a new page where they can see reviews of target user
 
 `Exceptions:`
+nothing really
 
 ***
 
-## 24. View my reviews
+## 24. View my review
 
-`Participators:`
+`Participators:` User
 
-`Goal:`
+`Goal:` User sees a list of their own reviews
 
-`Trigger:`
+`Trigger:` User selects to see their own reviews 
 
-`Precondition:`
+`Precondition:` Nothing really
 
-`Postcondition:`
+`Postcondition:`User is directed to a page with a list of their own reviews
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to see their own reviews
+2. System retrieves reviews from database 
+3. System directs user to a new page where they can see their own reviews
 
 `Exceptions:`
 
@@ -585,23 +589,23 @@ If user has location services on then also have an indicator of the user's locat
 
 ##  26. View map of tasks
 
-`Participators:`
+`Participators:` Provider
 
-`Goal:`
+`Goal:` Provider sees a map of nearby tasks
 
-`Trigger:`
+`Trigger:` Provider selects to view map of tasks
 
-`Precondition:`
+`Precondition:` nothing really
 
-`Postcondition:`
+`Postcondition:` Provider is directed to a map with nearby tasks
 
 `Basic flow:`
-1. ...
-2. ...
-3. ...
+1. User selects to view map of tasks
+2. System directs Provider to a new page with a map with nearby tasks pinned
 
 `Exceptions:`
-
+Only tasks within 5km of the Provider's current location is shown
+If user has location services turned off, a prompt is shown to tell them to turn it on
 
 ***
 
@@ -618,12 +622,12 @@ If user has location services on then also have an indicator of the user's locat
 `Postcondition:` Uploaded photo compressed to 65536 bytes and added to database 
 
 `Basic flow:`
-1. 
-2. 
-3. 
+1. Requester tries to upload photo with file size greater than 65536 bytes
+2. System compresses photo to 65536 bytes
+3. System adds photo database under the approiate task
 
 `Exceptions:`
-
+If the photo is under 65536 bytes then nothing happens
 
 ***
 
