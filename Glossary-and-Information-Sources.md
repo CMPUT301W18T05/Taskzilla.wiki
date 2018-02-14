@@ -22,7 +22,7 @@ N/A
 3. [Kijiji](https://www.kijiji.ca/)
 
 # **License**
-Copyright 2018 Andy Li, Colin Choi, James Sun, Jeremy Ng, Micheal Nguyen, Wyatt Praharenka 
+Copyright 2018 Ⓒ Andy Li, Colin Choi, James Sun, Jeremy Ng, Micheal Nguyen, Wyatt Praharenka 
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
