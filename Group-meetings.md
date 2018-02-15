@@ -8,3 +8,7 @@
 * Start and finished Glossary and Information sources
 * Start and finished User Interface Mockup and Storyboard
 * Created Homepage
+
+## February 15, 2018
+
+* Start and finished released planning 
