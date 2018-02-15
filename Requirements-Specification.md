@@ -638,7 +638,7 @@ nothing really
 
 ***
 
-##  28. Compress incoming photos
+##  27. Compress incoming photos
 
 `Participators:` Requester 
 
