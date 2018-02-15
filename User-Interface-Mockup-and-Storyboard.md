@@ -1,2 +1,2 @@
-[View fullsize](https://imgur.com/a/MwD3n)
+[View fullsize](https://camo.githubusercontent.com/0806e55be9dfcd554d578e715f374c21664c3cca/68747470733a2f2f692e696d6775722e636f6d2f313935567a594b2e6a7067)
 ![taskzilla storyboard](https://i.imgur.com/195VzYK.jpg)
