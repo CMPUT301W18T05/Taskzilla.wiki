@@ -341,15 +341,16 @@ nothing really
 1. User taps 'Sign Up'
 2. System directs user to a page to fill out info
 3. User fills in info 
-4. System creates new profile in database
-5. System logs user in
+4. User selects "Create Profile"
+5. System creates new profile in database
+6. System logs user in
 
 `Exceptions:`
 
-If user does not fill out all required info
-System throws an error telling the user to fill out required info
-If user inserts unallowed characters/too many characters in text boxes
-System throws an error telling user to make changes
+4. If user does not fill out all required info <br></br>
+4.1 System throws a message telling the user to fill out required info
+3. If user inserts unallowed characters/too many characters in text boxes <br></br>
+3.1 System throws a message telling user to make changes
 
 ***
 
@@ -374,9 +375,9 @@ System throws an error telling user to make changes
 
 `Exceptions:`
 
-If there is no account with the provided login information
-System displays an error
-System stays at login page 
+2. If there is no account with the provided login information <br></br>
+2.1 System displays an error <br></br>
+2.2 System stays at login page 
 
 ***
 
@@ -422,7 +423,8 @@ nothing really
 
 `Exceptions:`
 
-Provider bids a negative value, system should throw an error telling them to change it
+3. If Provider bids a negative value <br></br>
+3.1 System throw a message telling them to change it
 
 ***
 
@@ -444,7 +446,8 @@ Provider bids a negative value, system should throw an error telling them to cha
 
 `Exceptions:`
 
-If user does not have any bids then display a message saying so
+1. If user does not have any bids <br></br>
+1.1 Display a message saying so
 
 ***
 
@@ -466,7 +469,8 @@ If user does not have any bids then display a message saying so
 
 `Exceptions:`
 
-If Provider disables notifications then no notifications is sent to Provider's device
+2. If Provider disables notifications <br></br>
+2.1 No notifications is sent to Provider's device
 
 ***
 
@@ -510,7 +514,8 @@ nothing really
 
 `Exceptions:`
 
-If there are no other bidders then the task status changes back to requested
+2. If there are no other bidders <br></br>
+2.1 The task status changes back to requested
 
 ***
 # Review management
@@ -529,12 +534,14 @@ If there are no other bidders then the task status changes back to requested
 `Basic flow:`
 1. User selects to create a review for target user 
 2. System directs user to a new page where they can write a review for target user
-3. User types in review data and selects confirm
-4. System stores the review under the user and target user's name
+3. User types in review data 
+4. User selects confirm
+5. System stores the review
 
 `Exceptions:`
-User can select if the review is for the target user as a Requester or Provider
-If required fields are not filled out, throw an message telling the user to fill them out 
+1. User can select if the review is for the target user as a Requester or Provider
+4. If required fields are not filled out <br></br>
+4.1 Throw a message telling the user to fill them out 
 
 ***
 
@@ -560,7 +567,7 @@ nothing really
 
 ***
 
-## 24. View my review
+## 24. View my reviews
 
 `Participators:` User
 
@@ -568,7 +575,7 @@ nothing really
 
 `Trigger:` User selects to see their own reviews 
 
-`Precondition:` Nothing really
+`Precondition:` User is logged in
 
 `Postcondition:`User is directed to a page with a list of their own reviews
 
@@ -578,7 +585,7 @@ nothing really
 3. System directs user to a new page where they can see their own reviews
 
 `Exceptions:`
-
+nothing really
 
 ***
 # Misc.
@@ -601,8 +608,10 @@ nothing really
 
 `Exceptions:`
 
-If there is no location details about a task then no minimap is displayed
-If user has location services on then also have an indicator of the user's location
+1. If there is no location details about a task <br></br>
+1.1 No minimap is displayed
+3. If user has location services on then <br></br>
+3.1 Also have an indicator of the user's location
 
 ***
 
@@ -623,8 +632,9 @@ If user has location services on then also have an indicator of the user's locat
 2. System directs Provider to a new page with a map with nearby tasks pinned
 
 `Exceptions:`
-Only tasks within 5km of the Provider's current location is shown
-If user has location services turned off, a prompt is shown to tell them to turn it on
+2. Only tasks within 5km of the Provider's current location is shown
+2. If user has location services turned off
+2.1 Throw a message telling them to turn it on
 
 ***
 
@@ -646,7 +656,8 @@ If user has location services turned off, a prompt is shown to tell them to turn
 3. System adds photo database under the approiate task
 
 `Exceptions:`
-If the photo is under 65536 bytes then nothing happens
+1. If the photo is under 65536 bytes 
+1.1 Nothing happens
 
 ***
 
