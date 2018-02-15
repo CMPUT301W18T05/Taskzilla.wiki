@@ -7,18 +7,19 @@
 
 `Trigger:` User goes to tasks list page
 
-`Precondition:` User is logged in
+`Precondition:` nothing really
 
 `Postcondition:` The tasks are listed in order
 
 `Basic flow:` 
-1. User arrives at tasks list page
+1. User navigates to tasks list page
 2. System retrieves a list of all the tasks with basic information from database
 3. System lists all tasks in order
 
 `Exceptions:`
 
-If there are no tasks, display a message saying no tasks
+3. If there are no tasks <br></br>
+3.1 Display a message saying no tasks
 
 ***
 
@@ -41,7 +42,8 @@ If there are no tasks, display a message saying no tasks
 
 `Exceptions:`
 
-If there are no tasks fulfilling search condition, display a message saying so
+3. If there are no tasks fulfilling search condition <br></br>
+3.1 Display a message saying so
 
 ***
 
@@ -61,11 +63,14 @@ If there are no tasks fulfilling search condition, display a message saying so
 1. Requester taps 'add task' button.
 2. System prompts Requester for details about task.
 3. Requester fills details appropriately.
-3. Requester finalizes advertisement.
-4. System adds the task to its database to display to bidders with initial status: requested.
+4. Requester finalizes advertisement.
+5. System adds the task to its database to display to bidders with initial status: requested.
 
 `Exceptions:`
-If any required fields are not filled out, throw an error, require the requester to fill out required fields
+
+4. If any required fields are not filled out <br></br>
+4.1 Throw an error <br></br>
+4.2 Require the requester to fill out required fields
 
 ***
 
@@ -87,9 +92,11 @@ If any required fields are not filled out, throw an error, require the requester
 3. System deletes task from database
 
 `Exceptions:`
+1. If task is currently assigned <br></br>
+1.1 Prompt saying task cannot be deleted
 
-If task is currently assigned then prompt saying task cannot be deleted
-If Requester clicks 'cancel' task is not deleted
+2. If Requester clicks 'cancel' <br></br>
+2.1 Task is not deleted
 
 ***
 
@@ -108,15 +115,19 @@ If Requester clicks 'cancel' task is not deleted
 `Basic flow:`
 1. Requester taps 'edit task'
 2. System directs task requester to a new page with info to edit
-2. Requester changes info related to the task
-3. Requester finalizes updates
-4. System updates the corresponding record in the database
+3. Requester changes info related to the task
+4. Requester finalizes updates
+5. System updates the corresponding record in the database
 
 `Exceptions:`
 
-Requester clicks 'cancel', system should not apply any changes made
-Requester tries to uploads a photo larger than 65536 bytes, system should throw an error and not allow the upload
-If task is currently assigned then task cannot be edited
+3. If Requester clicks 'cancel' <br></br>
+3.1 System should not apply any changes made<br></br>
+3.2 System directs Requester to the previous page 
+3. If Requester tries to uploads a photo larger than 65536 bytes<br></br>
+3.1 System should throw a message saying the photo will be compressed 
+1. If task is currently assigned <br></br>
+1.1 Then task cannot be edited
 
 ***
 
@@ -141,7 +152,9 @@ Requester declines a provider's bid
 2. System changes task status appropriately
 
 `Exceptions:`
-nothing really
+
+1. If Requester changes task status from assigned to bidded or requested without first un-assigning the Provider <br></br>
+1.1 Throw an error saying so
 
 ***
 
@@ -155,7 +168,7 @@ nothing really
 
 `Precondition:` Provider logged in
 
-`Postcondition:` Provider directed to a page with a list of currently assigned tasks to the Provider
+`Postcondition:` Provider directed to a page with a list of currently assigned tasks
 
 `Basic flow:`
 1. Provider taps 'view my assigned tasks'
@@ -163,8 +176,8 @@ nothing really
 
 `Exceptions:`
 
-If Provider has no assigned tasks, system displays no assigned tasks
-
+2. If Provider has no assigned tasks <br></br>
+2.1 System displays a message saying no assigned tasks
 ***
 
 ## 8. View my requested tasks
@@ -185,7 +198,8 @@ If Provider has no assigned tasks, system displays no assigned tasks
 
 `Exceptions:`
 
-If User has no requested tasks, system displays message saying no requested tasks
+1. If User has no requested tasks <br></br>
+1.1 System displays message saying no requested tasks
 
 ***
 
@@ -230,7 +244,8 @@ nothing really
 4. System updates database with everything that was changed
 
 `Exceptions:`
-If user used some underhand methods while offline then throw a warning
+3. If user used some underhand edits while offline and tries to update the database <br></br>
+3.1 then throw a warning
 
 ***
 
@@ -244,7 +259,7 @@ If user used some underhand methods while offline then throw a warning
 
 `Precondition:` Requester is adding/editing a task 
 
-`Postcondition:` Photographs are attached to the task details and can be viewed
+`Postcondition:` Photographs are attached to the task details 
 
 `Basic flow:`
 1. Requester selects the "Attach Photographs" option while editing their task
@@ -254,8 +269,10 @@ If user used some underhand methods while offline then throw a warning
 
 `Exceptions:`
 
-If any photograph is greater than or equal to 65536 bytes in size, compress photo to 65536 bytes
-Requester can only attach 9 photos
+4. If any photograph is greater than or equal to 65536 bytes in size <br></br>
+4.1 Compress photo to 65536 bytes
+3. If Requester tries to attach more than 9 photos <br></br>
+3.1 Throw a message saying they cannot attach more than 9 photos
 
 ***
 # User profile management
@@ -273,11 +290,12 @@ Requester can only attach 9 photos
 
 `Basic flow:`
 1. User selects to view target user's profile
-2. User is directed to target user's profile page
+2. System directs User to target user's profile page
 
 `Exceptions:`
 
-If target user's account no longer exists, raise an error saying so
+1. If target user's account no longer exists <br></br>
+1.1 Throw an error saying so
 
 ***
 
@@ -302,7 +320,8 @@ If target user's account no longer exists, raise an error saying so
 
 `Exceptions:`
 
-If some fields are incorrectly filled, an error message is displayed
+4. If some fields are incorrectly filled <br></br>
+4.1 Throw a message saying they must fill each fields correctly
 
 ***
 
