@@ -12,7 +12,7 @@ Team:
 # Project Details
 
 * [Appendix Uses Cases](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Appendix---Use-Cases)
-* [Meeting times](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Group-meetings)
+* [Meeting Times](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Group-meetings)
 * [Project Problem Description](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Project-Problem-Description)
 
 ## Project Part 2
