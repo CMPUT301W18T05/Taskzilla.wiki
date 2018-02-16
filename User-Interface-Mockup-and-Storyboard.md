@@ -90,7 +90,7 @@
 
 ## 15. User login
 
-`Flow:` 1 
+`Flow:` 1
 
 ***
 
@@ -108,7 +108,7 @@
 
 ## 18. View my bids
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 16
 
 ***
 
