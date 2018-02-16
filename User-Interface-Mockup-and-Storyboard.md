@@ -5,31 +5,31 @@
 ***
 # Task management
 ## 1. List all tasks
-`Flow:` 
+`Flow:` 1 --> 2 --> 7
 
 ***
 
 ## 2. Search for task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 
 
 ***
 
 ## 3. Add task
 
-`Flow: test`
+`Flow:` 1 --> 4 --> 10
 
 ***
 
 ## 4. Delete task
 
-`Flow:` 
+`Flow:`
 
 ***
 
 ## 5. Edit tasks
 
-`Flow:` 1
+`Flow:` 1 --> 2 --> 4 --> 12
 
 
 ***
@@ -42,7 +42,7 @@
 
 ## 7. View my assigned tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> tap provider
 
 ***
 
@@ -72,13 +72,13 @@
 # User profile management
 ## 12. View other profiles
 
-`Flow:` 
+`Flow:` Anywhere there is a username --> 15.
 
 ***
 
 ## 13. Edit profile
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 9 --> 3
 
 ***
 
@@ -96,7 +96,7 @@
 
 ##  16. View my profile
 
-`Flow:` 1 --> 2 --> 9
+`Flow:`
 
 ***
 # Bid management
@@ -156,7 +156,7 @@
 
 ##  26. View map of tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8
 
 ***
 
