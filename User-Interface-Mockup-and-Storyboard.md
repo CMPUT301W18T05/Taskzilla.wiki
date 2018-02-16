@@ -84,25 +84,25 @@
 
 ## 14. Create new profile
 
-`Flow:` 
+`Flow:` 1 --> 3
 
 ***
 
 ## 15. User login
 
-`Flow:` 
+`Flow:` 1 
 
 ***
 
 ##  16. View my profile
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 9
 
 ***
 # Bid management
 ## 17. Bid/rebid on task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> 14
 
 ***
 
