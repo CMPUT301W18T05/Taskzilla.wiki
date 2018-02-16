@@ -17,13 +17,13 @@
 
 ## 3. Add task
 
-`Flow:` 1 --> 4 --> 10
+`Flow:` 1 --> 4 --> 10 --> tap Add Task
 
 ***
 
 ## 4. Delete task
 
-`Flow:` 1 --> 2 --> 4 --> 12
+`Flow:` 1 --> 2 --> 4 --> 12 -> tap trash
 
 ***
 
@@ -66,7 +66,7 @@
 
 ## 11. Attach photograph
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 10 --> tap add photo
 
 ***
 # User profile management
