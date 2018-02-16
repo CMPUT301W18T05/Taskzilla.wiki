@@ -17,7 +17,7 @@
 
 ## 3. Add task
 
-`Flow: test`
+`Flow: 1 --> 2 --> 7`
 
 ***
 
