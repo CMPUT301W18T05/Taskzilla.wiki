@@ -90,19 +90,19 @@
 
 ## 15. User login
 
-`Flow:` 1
+`Flow:` 1 
 
 ***
 
 ##  16. View my profile
 
-`Flow:` 1 --> 2 --> 9
+`Flow:`
 
 ***
 # Bid management
 ## 17. Bid/rebid on task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> 14
 
 ***
 
