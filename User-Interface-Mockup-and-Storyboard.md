@@ -96,7 +96,7 @@
 
 ##  16. View my profile
 
-`Flow:`
+`Flow:` 1 --> 2 --> 9
 
 ***
 # Bid management
