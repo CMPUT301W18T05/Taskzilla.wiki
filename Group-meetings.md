@@ -1,5 +1,7 @@
 ## February 12, 2018
 
+* Created wiki
+* Discussed outline of application and necessary use cases
 * Split up use cases
 
 ## February 14, 2018
