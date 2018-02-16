@@ -72,31 +72,31 @@
 # User profile management
 ## 12. View other profiles
 
-`Flow:` 
+`Flow:` Anywhere there is a username --> 15.
 
 ***
 
 ## 13. Edit profile
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 9 --> 3
 
 ***
 
 ## 14. Create new profile
 
-`Flow:` 
+`Flow:` 1 --> 3
 
 ***
 
 ## 15. User login
 
-`Flow:` 
+`Flow:` 1
 
 ***
 
 ##  16. View my profile
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 9
 
 ***
 # Bid management
@@ -156,7 +156,7 @@
 
 ##  26. View map of tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8
 
 ***
 
