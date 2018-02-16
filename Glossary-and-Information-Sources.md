@@ -3,8 +3,8 @@
 Word | Definition 
 --- | ---
 **[Bidder](https://dictionary.cambridge.org/dictionary/english/bidder)** | A provider bidding on a task.
-**[Provider](http://www.businessdictionary.com/definition/provider.html)** | An individual providing their services by making a monetary bid on a task.
-**[Requester](http://www.dictionary.com/browse/requester)** | An individual seeking 
+**[Provider](http://www.businessdictionary.com/definition/provider.html)** | An individual providing their services for a task.
+**[Requester](http://www.dictionary.com/browse/requester)** | An individual seeking a provider to accomplish a task.
 **[Target User](https://en.oxforddictionaries.com/definition/target)** | Another user.
 **[Task](https://www.merriam-webster.com/dictionary/task)** | Work to be done. 
 **[Task status](http://www.dictionary.com/browse/status)** | The current state the task is in.
