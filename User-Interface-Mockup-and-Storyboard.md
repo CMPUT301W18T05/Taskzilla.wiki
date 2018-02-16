@@ -42,7 +42,7 @@
 
 ## 7. View my assigned tasks
 
-`Flow:` 1 --> 2 --> 4 --> 5
+`Flow:` 1 --> 2 --> 4 --> tap provider
 
 ***
 
