@@ -150,7 +150,7 @@
 # Misc.
 ## 25. View geolocation details of a task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> tap on map
 
 ***
 
