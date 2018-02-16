@@ -23,7 +23,7 @@
 
 ## 4. Delete task
 
-`Flow:`
+`Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
@@ -36,25 +36,25 @@
 
 ## 6. Change status of task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
 ## 7. View my assigned tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 5
 
 ***
 
 ## 8. View my requested tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 
 
 ***
 
 ## 9. View selected task info
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
@@ -120,13 +120,13 @@
 
 ## 20. Accept bid on my task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 
 ## 21. Decline bid on my task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 # Review management
@@ -183,7 +183,7 @@
 
 ## . View bids on task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 
 
 ***
 
