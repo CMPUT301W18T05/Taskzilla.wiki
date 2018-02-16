@@ -29,7 +29,7 @@
 
 ## 5. Edit tasks
 
-`Flow:` 1 --> 2 --> 4 --> 12
+`Flow:` 1 --> 2 --> 4 --> 12 --> tap edit
 
 
 ***
@@ -156,7 +156,7 @@
 
 ##  26. View map of tasks
 
-`Flow:` 1 --> 2 --> 7 --> 8
+`Flow:` 1 --> 2 --> 7 tap map --> 8
 
 ***
 
