@@ -5,7 +5,7 @@
 ***
 # Task management
 ## 1. List all tasks
-`Flow:` 
+`Flow:` 1 --> 2 --> 7
 
 ***
 
@@ -17,13 +17,13 @@
 
 ## 3. Add task
 
-`Flow:` 1 --> 2 --> 7
+`Flow:` 1 --> 4 --> 10
 
 ***
 
 ## 4. Delete task
 
-`Flow:` 
+`Flow:`
 
 ***
 
