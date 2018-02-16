@@ -152,13 +152,13 @@ The numbers on the following flows refer to a stage in the above storyboard.
 # Misc.
 ## 25. View geolocation details of a task
 
-`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> tap on map
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 (tap on map) --> 19
 
 ***
 
 ##  26. View map of tasks
 
-`Flow:` 1 --> 2 --> 7 tap map --> 8
+`Flow:` 1 --> 2 --> 7 tap map icon --> 8 (Search shows nearby tasks) --> 17
 
 ***
 
@@ -171,7 +171,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 # drafts
 ## . View photograph
 
-`Flow:` 
+`Flow:` 6 (tap on photo) --> 18
 
 
 ***
