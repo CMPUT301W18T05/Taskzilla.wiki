@@ -12,3 +12,4 @@
 ## February 15, 2018
 
 * Start and finished released planning 
+* Final adjustments on project part 2
