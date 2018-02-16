@@ -19,26 +19,26 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 3. Add task
 
-`Flow:` 1 --> 4 --> 10
+`Flow:` 1 --> 4 --> 10 --> tap Add Task
 
 ***
 
 ## 4. Delete task
 
-`Flow:`
+`Flow:` 1 --> 2 --> 4 --> 12 -> tap trash
 
 ***
 
 ## 5. Edit tasks
 
-`Flow:` 1 --> 2 --> 4 --> 12
+`Flow:` 1 --> 2 --> 4 --> 12 --> tap edit
 
 
 ***
 
 ## 6. Change status of task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
@@ -50,13 +50,13 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 8. View my requested tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 
 
 ***
 
 ## 9. View selected task info
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
@@ -68,7 +68,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 11. Attach photograph
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 10 --> tap add photo
 
 ***
 # User profile management
@@ -92,7 +92,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 15. User login
 
-`Flow:` 1
+`Flow:` 1 
 
 ***
 
@@ -104,7 +104,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 # Bid management
 ## 17. Bid/rebid on task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> 14
 
 ***
 
@@ -122,13 +122,13 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 20. Accept bid on my task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 
 ## 21. Decline bid on my task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 # Review management
@@ -152,13 +152,13 @@ The numbers on the following flows refer to a stage in the above storyboard.
 # Misc.
 ## 25. View geolocation details of a task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> tap on map
 
 ***
 
 ##  26. View map of tasks
 
-`Flow:` 1 --> 2 --> 7 --> 8
+`Flow:` 1 --> 2 --> 7 tap map --> 8
 
 ***
 
@@ -185,7 +185,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## . View bids on task
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 4 --> 12 
 
 ***
 
