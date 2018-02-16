@@ -3,6 +3,8 @@
 
 
 ***
+The numbers on the following flows refer to a stage in the above storyboard.
+
 # Task management
 ## 1. List all tasks
 `Flow:` 1 --> 2 --> 7
