@@ -156,7 +156,7 @@
 
 ##  26. View map of tasks
 
-`Flow:` 
+`Flow:` 1 --> 2 --> 7 --> 8
 
 ***
 
