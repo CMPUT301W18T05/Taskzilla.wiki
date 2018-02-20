@@ -92,6 +92,7 @@
 3. System deletes task from database
 
 `Exceptions:`
+
 1. If task is currently assigned <br></br>
 1.1 Prompt saying task cannot be deleted
 
@@ -221,7 +222,6 @@ Requester declines a provider's bid
 3. System directs the user to another page with details of the task 
 
 `Exceptions:`
-nothing really
 
 ***
 
@@ -244,6 +244,7 @@ nothing really
 4. System updates database with everything that was changed
 
 `Exceptions:`
+
 3. If user used some underhand edits while offline and tries to update the database <br></br>
 3.1 then throw a warning
 
@@ -399,7 +400,6 @@ nothing really
 3. System directs user to a new page with user's profile details
 
 `Exceptions:`
-nothing really
 
 ***
 # Bid management
@@ -492,7 +492,6 @@ nothing really
 3. System changes task status to assigned
 
 `Exceptions:`
-nothing really
 
 ***
 
@@ -539,6 +538,7 @@ nothing really
 5. System stores the review
 
 `Exceptions:`
+
 1. User can select if the review is for the target user as a Requester or Provider
 4. If required fields are not filled out <br></br>
 4.1 Throw a message telling the user to fill them out 
@@ -563,7 +563,6 @@ nothing really
 3. System directs user to a new page where they can see reviews of target user
 
 `Exceptions:`
-nothing really
 
 ***
 
@@ -585,7 +584,6 @@ nothing really
 3. System directs user to a new page where they can see their own reviews
 
 `Exceptions:`
-nothing really
 
 ***
 # Misc.
@@ -632,6 +630,7 @@ nothing really
 2. System directs Provider to a new page with a map with nearby tasks pinned
 
 `Exceptions:`
+
 2. Only tasks within 5km of the Provider's current location is shown
 2. If user has location services turned off
 2.1 Throw a message telling them to turn it on
@@ -656,6 +655,7 @@ nothing really
 3. System adds photo database under the approiate task
 
 `Exceptions:`
+
 1. If the photo is under 65536 bytes 
 1.1 Nothing happens
 
@@ -702,7 +702,6 @@ nothing really
 4. System adds a minimap centered around the selected location to the details of the task
 
 `Exceptions:`
-nothing really
 
 ***
 
@@ -724,6 +723,7 @@ nothing really
 2. System lists the bids on a task
 
 `Exceptions:`
+
 If no bids on the task
 System displays 'no bids' message of some sort
 
@@ -746,7 +746,6 @@ System displays 'no bids' message of some sort
 2. System obtains displays an interactive map with all nearby tasks
 
 `Exceptions:`
-none
 
 ***
 
