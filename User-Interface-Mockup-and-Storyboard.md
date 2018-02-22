@@ -8,25 +8,23 @@ This screen allows the user to search for a task by name or click the map icon i
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to request a task by inputting a title, description and location. The user is also allowed to add a photo if they'd like.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to view a list of tasks that they are assigned to. Showing the title, status, username and accepted bid of the request. The user can also click on
+the task for more details and has the option to sort the list.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
+This screen allows the user to view a list of tasks that they have requested. The user can also click on the task for more details and has the option to sort the list.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
 <br />
 This screen allows the user to view details of a task such as the task name, location, requester and photos. This screen will show whenever a task in a list is tapped on. The status will either be Assigned, Bidded, Requested or Done depending on the status of the task. Tapping on a thumbnail will show an enlarged view of the photo. Tapping on a username will show a page with the user details. Tapping on the map thumbnail will open a map with a more detailed view.
-<br />
-<hr />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
-<br />
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=150></img>
