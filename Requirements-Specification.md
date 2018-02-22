@@ -184,6 +184,8 @@ Requester declines a provider's bid
 
 ## 7. View my assigned tasks
 
+**US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.**
+
 **US 06.01.01: As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.**
 
 `Participators:` Provider
