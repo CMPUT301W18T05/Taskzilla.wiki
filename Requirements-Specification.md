@@ -1,6 +1,9 @@
 ***
 # Task management
 ## 1. List all tasks
+
+**"Wow" Factor: User views a list of all tasks listed in order.**
+
 `Participators:` User
 
 `Goal:` User sees a list of all the tasks
@@ -393,6 +396,8 @@ Requester declines a provider's bid
 
 ## 15. User login
 
+**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
+
 `Participators:` User
 
 `Goal:` Let the user log into their account
@@ -470,7 +475,7 @@ Requester declines a provider's bid
 
 ## 18. View my bids
 
-**US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
+**US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.**
 
 `Participators:` Provider
 
@@ -494,6 +499,8 @@ Requester declines a provider's bid
 ***
 
 ## 19. Notify bid accepted
+
+**"Wow" Factor: Provider notified when their bid has been accepted by the requester.**
 
 `Participators:` Provider
 
