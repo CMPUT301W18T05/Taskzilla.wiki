@@ -144,6 +144,8 @@
 
 ## 6. Change status of task
 
+**US 05.06.01: ...setting its status to assigned...**
+
 **US 07.01.01: As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.**
 
 **US 07.02.01: As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.**
@@ -175,6 +177,8 @@ Requester declines a provider's bid
 
 ## 7. View my assigned tasks
 
+**US 06.01.01: As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.**
+
 `Participators:` Provider
 
 `Goal:` Display a list of tasks assigned to Provider
@@ -196,6 +200,8 @@ Requester declines a provider's bid
 ***
 
 ## 8. View my requested tasks
+
+**US 06.02.01: As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.**
 
 `Participators:` User
 
@@ -220,6 +226,8 @@ Requester declines a provider's bid
 
 ## 9. View selected task info
 
+**US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).**
+
 `Participators:` User 
 
 `Goal:` User sees details of a task
@@ -240,6 +248,8 @@ Requester declines a provider's bid
 ***
 
 ##  10. Offline task management
+
+**US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.*
 
 `Participators:` User 
 
@@ -265,6 +275,8 @@ Requester declines a provider's bid
 ***
 
 ## 11. Attach photograph
+
+**US 09.01.01: As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.**
 
 `Participators:` Requester
 
@@ -293,6 +305,8 @@ Requester declines a provider's bid
 # User profile management
 ## 12. View other profiles
 
+**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
+
 `Participators:` User, target user
 
 `Goal:` User sees target user's profile details
@@ -315,6 +329,8 @@ Requester declines a provider's bid
 ***
 
 ## 13. Edit profile
+
+**US 03.02.01: As a user, I want to edit the contact information in my profile.**
 
 `Participators:` User
 
@@ -341,6 +357,12 @@ Requester declines a provider's bid
 ***
 
 ## 14. Create new profile
+
+**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
+
+**US 03.01.02:As a user, I want the maximum length of a username to be at least 8 characters.**
+
+**US 03.01.03:As a user, I want the contact information to include an email address and a phone number.**
 
 `Participators:` User
 
@@ -398,6 +420,8 @@ Requester declines a provider's bid
 
 ##  16. View my profile
 
+**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
+
 `Participators:` User
 
 `Goal:` User is directed to their profile page
@@ -418,6 +442,8 @@ Requester declines a provider's bid
 ***
 # Bid management
 ## 17. Bid/rebid on task
+
+**US 05.01.01: As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.**
 
 `Participators:` Provider
 
@@ -443,6 +469,8 @@ Requester declines a provider's bid
 ***
 
 ## 18. View my bids
+
+**US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.
 
 `Participators:` Provider
 
@@ -490,6 +518,8 @@ Requester declines a provider's bid
 
 ## 20. Accept bid on my task
 
+**US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, ..., and clearing any other bids on that task.**
+
 `Participators:` Requester
 
 `Goal:` Accept the bid of a Provider
@@ -510,6 +540,8 @@ Requester declines a provider's bid
 ***
 
 ## 21. Decline bid on my task
+
+**US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.**
 
 `Participators:` Requester
 
@@ -533,6 +565,8 @@ Requester declines a provider's bid
 ***
 # Review management
 ## 22. Write Review for target user 
+
+**"Wow" Factor: User able to rate and write a review for another after task done. Both a provider rating and a requester rating**
 
 `Participators:` User
 
@@ -561,6 +595,8 @@ Requester declines a provider's bid
 
 ## 23. View reviews of target user 
 
+**"Wow" Factor: A user is able to see another user's rating and reviews.**
+
 `Participators:` User
 
 `Goal:` User sees list of review for target user
@@ -582,6 +618,8 @@ Requester declines a provider's bid
 
 ## 24. View my reviews
 
+**"Wow" Factor: A user is able to view their own reviews.**
+
 `Participators:` User
 
 `Goal:` User sees a list of their own reviews
@@ -602,6 +640,8 @@ Requester declines a provider's bid
 ***
 # Misc.
 ## 25. View geolocation details of a task
+
+**US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.**
 
 `Participators:` User
 
@@ -629,6 +669,8 @@ Requester declines a provider's bid
 
 ##  26. View map of tasks
 
+**US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
+
 `Participators:` Provider
 
 `Goal:` Provider sees a map of nearby tasks
@@ -652,6 +694,8 @@ Requester declines a provider's bid
 ***
 
 ##  27. Compress incoming photos
+
+**US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.**
 
 `Participators:` Requester 
 
