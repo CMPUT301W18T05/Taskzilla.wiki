@@ -7,7 +7,7 @@
 
 `Trigger:` User goes to tasks list page
 
-`Precondition:` nothing really
+`Precondition:` 
 
 `Postcondition:` The tasks are listed in order
 
@@ -61,7 +61,7 @@
 
 `Trigger:` Requester taps 'add task' button
 
-`Precondition:` nothing really
+`Precondition:`
 
 `Postcondition:` On success, the described task is advertised to bidders to bid on
 
