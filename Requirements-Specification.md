@@ -540,7 +540,7 @@ Requester declines a provider's bid
 
 `Trigger:` User selects to create a review for target user 
 
-`Precondition:` nothing really
+`Precondition:` 
 
 `Postcondition:` A new review is added to the database under the user and target user's name
 
