@@ -58,6 +58,10 @@
 
 **US 01.01.01: As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.**
 
+**US 01.01.02: As a task requester, I want the maximum length of the task title to be at least 30 characters.**
+
+**US 01.01.03: As a task requester, I want the maximum length of the task description to be at least 300 characters.**
+
 `Participators:` Requester
 
 `Goal:` Advertise task to bidders
