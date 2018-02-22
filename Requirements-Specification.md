@@ -151,6 +151,8 @@
 
 ## 6. Change status of task
 
+**US 02.02.01: As a task requester or provider, I want a task to have a status to be one of: requested, bidded, assigned, or done.**
+
 **US 05.06.01: ...setting its status to assigned...**
 
 **US 07.01.01: As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.**
