@@ -53,6 +53,6 @@ Team:
 
 ## Project Part 3
 
-1. Addressing Feedback
+1. [Addressing Feedback](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Addressing-Feedback)
 2. [Object-Oriented Analysis and Design](
 3. [Unit Testing](
