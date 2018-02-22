@@ -8,7 +8,7 @@ This screen allows the user to search for a task by name or click the map icon i
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
-This screen allows the user to request a task by inputting a title, description and location. The user is also allowed to add a photo if they'd like.
+This screen allows the user to request a task by inputting a title, description and location. The user also has the option to add photos to the task.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
