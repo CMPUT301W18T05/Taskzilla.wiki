@@ -18,27 +18,25 @@ add text
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
-add text
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to view details of a task such as the task name, location, requester and photos. This screen will show whenever a task in a list is tapped on. The status will either be Assigned, Bidded, Requested or Done depending on the status of the task. Tapping on a thumbnail will show an enlarged view of the photo. Tapping on a username will show a page with the user details. Tapping on the map thumbnail will open a map with a more detailed view.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
-add text
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=150></img>
 <br />
-add text
+This screen is the first to show when the user opens the application. This allows the user to login if they are already signed up or start the sign up process if they wish to sign up.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to view their own profile or the profile of another user. This screen will show whenever a user taps a username on a page.
 <br />
 <hr />
 <img src="" width=150></img>
