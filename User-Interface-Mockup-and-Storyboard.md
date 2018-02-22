@@ -1,30 +1,42 @@
 [View fullsize](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/mockup.png?raw=true)
 ![taskzilla storyboard](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/mockup.png?raw=true)
 
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/search.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=250></img>
+<br />
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
+<br />
+<img src="" width=250></img>
+<br />
 
 ***
 The numbers on the following flows refer to a stage in the above storyboard.
 
 # Task management
 ## 1. List all tasks
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/search.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 7
 
 ***
 
 ## 2. Search for task
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/search_result.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 7 --> 8 
 
 ***
 
 ## 3. Add task
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 4 --> 10 --> tap Add Task
 
@@ -37,8 +49,6 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 
 ## 5. Edit tasks
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12 --> tap edit
 
@@ -46,32 +56,24 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 
 ## 6. Change status of task
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12
 
 ***
 
 ## 7. View my assigned tasks
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> tap provider
 
 ***
 
 ## 8. View my requested tasks
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 
 
 ***
 
 ## 9. View selected task info
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12
 
@@ -92,8 +94,6 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 # User profile management
 ## 12. View other profiles
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
-<br />
 
 `Flow:` Anywhere there is a username --> 15.
 
@@ -101,29 +101,22 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ## 13. Edit profile
 
-<img src="" width=250></img>
-<br />
 `Flow:` 1 --> 2 --> 9 --> 3
 
 ***
 
 ## 14. Create new profile
-<img src="" width=250></img>
-<br />
+
 `Flow:` 1 --> 3
 
 ***
 
 ## 15. User login
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=250></img>
-<br />
 `Flow:` 1
 
 ***
 
 ##  16. View my profile
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 9
 
@@ -136,80 +129,60 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 
 ## 18. View my bids
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 16
 
 ***
 
 ## 19. Notify bid accepted
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
 ***
 
 ## 20. Accept bid on my task
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 
 ## 21. Decline bid on my task
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 # Review management
 ## 22. Write Review for target user 
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
 ***
 
 ## 23. View reviews of target user 
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
 ***
 
 ## 24. View my reviews
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
 ***
 # Misc.
 ## 25. View geolocation details of a task
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 7 --> 8 --> 6 (tap on map) --> 19
 
 ***
 
 ##  26. View map of tasks
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 7 tap map icon --> 8 (Search shows nearby tasks) --> 17
 
 ***
 
 ##  27. Compress incoming photos
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
@@ -217,8 +190,6 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 # drafts
 ## . View photograph
-<img src="" width=250></img>
-<br />
 
 `Flow:` 6 (tap on photo) --> 18
 
@@ -226,8 +197,6 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 
 ## . Add geolocation
-<img src="" width=250></img>
-<br />
  
 `Flow:` 
 
@@ -235,16 +204,12 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 
 ## . View bids on task
-<img src="" width=250></img>
-<br />
 
 `Flow:` 1 --> 2 --> 4 --> 12 
 
 ***
 
 ## . Map of tasks
-<img src="" width=250></img>
-<br />
 
 `Flow:` 
 
