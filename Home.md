@@ -50,3 +50,9 @@ Team:
 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T05/Taskzilla/wiki/User-Interface-Mockup-and-Storyboard)
 3. [Release Planning](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Release-Planning)
 4. [Glossary and Information Sources](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Glossary-and-Information-Sources)
+
+## Project Part 3
+
+1. [Addressing Feedback](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Addressing-Feedback)
+2. [Object-Oriented Analysis and Design](
+3. [Unit Testing](
