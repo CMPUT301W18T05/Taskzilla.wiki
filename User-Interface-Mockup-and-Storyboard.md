@@ -19,7 +19,7 @@ the task for more details and has the option to sort the list.
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
-This screen allows the user to view a list of tasks that they have requested. The user can also click on the task for more details and has the option to sort the list.
+This screen allows the user to view a list of tasks that they have requested. A new task can be added by tapping the plus button. The user can also click on the task for more details and has the option to sort the list.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
@@ -36,12 +36,6 @@ This screen is the first to show when the user opens the application. This allow
 <br />
 This screen allows the user to view their own profile or the profile of another user. This screen will show whenever a user taps a username on a page.
 <br />
-<hr />
-<img src="" width=150></img>
-<br />
-add text
-<br />
-<hr />
 
 ***
 The numbers on the following flows refer to a stage in the above storyboard.
