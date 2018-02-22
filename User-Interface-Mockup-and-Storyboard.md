@@ -8,17 +8,18 @@ This screen allows the user to search for a task by name or click the map icon i
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to request a task by inputting a title, description and location. The user is also allowed to add a photo if they'd like.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to view a list of tasks that they are assigned to. Showing the title, status, username and accepted bid of the request. The user can also click on
+the task for more details and has the option to sort the list.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
-add text
+This screen allows the user to view a list of tasks that they have requested. The user can also click on the task for more details and has the option to sort the list.
 <br />
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
