@@ -54,5 +54,5 @@ Team:
 ## Project Part 3
 
 1. [Addressing Feedback](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Addressing-Feedback)
-2. [Object-Oriented Analysis and Design](
-3. [Unit Testing](
+2. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Object-Oriented-Analysis-and-Design)
+3. [Unit Testing](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Unit-Testing)
