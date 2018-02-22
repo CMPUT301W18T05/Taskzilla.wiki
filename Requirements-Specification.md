@@ -25,6 +25,10 @@
 
 ## 2. Search for task
 
+**US 04.01.01: As a task provider, I want to specify a set of keywords, and search for all tasks, with status: requested or bidded, whose description contains all the keywords.**
+
+**US 04.02.01: As a task provider, I want search results to show each task with its task requester username, title, status, lowest bid so far (if any).**
+
 `Participators:` User
 
 `Goal:` User sees a list of all the tasks that fulfill the search condition
@@ -48,6 +52,8 @@
 ***
 
 ## 3. Add task
+
+**US 01.01.01: As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.**
 
 `Participators:` Requester
 
@@ -76,6 +82,8 @@
 
 ## 4. Delete task
 
+**US 01.04.01: As a task requester, I want to delete a task of mine.**
+
 `Participators:` Requester
 
 `Goal:` Delete task
@@ -102,6 +110,8 @@
 ***
 
 ## 5. Edit tasks
+
+**US 01.03.01: As a task requester, I want to edit the details for any one of my tasks with status: requested.**
 
 `Participators:` Requester
 
@@ -134,6 +144,10 @@
 
 ## 6. Change status of task
 
+**US 07.01.01: As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.**
+
+**US 07.02.01: As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.**
+
 `Participators:` Provider or Requester
 
 `Goal:` Change status of a task to requested/bidded/assigned/done when Provider, Requester changes something
@@ -144,7 +158,7 @@ Requester accepts a Provider's bid
 Requester sets the task status to done
 Requester declines a provider's bid
 
-`Precondition:` Nothing really
+`Precondition:` 
 
 `Postcondition:` Task status is changed
 
@@ -334,7 +348,7 @@ Requester declines a provider's bid
 
 `Trigger:` User clicks 'Sign Up' button
 
-`Precondition:` No precondition
+`Precondition:` 
 
 `Postcondition:` Profile is created
 
@@ -436,7 +450,7 @@ Requester declines a provider's bid
 
 `Trigger:` Provider selects to view their bids 
 
-`Precondition:` None
+`Precondition:` 
 
 `Postcondition:` Provider is directed to a page with a list with their bids on tasks
 
@@ -553,7 +567,7 @@ Requester declines a provider's bid
 
 `Trigger:` User selects to see reviews for target user 
 
-`Precondition:` Nothing really
+`Precondition:`
 
 `Postcondition:` User is directed to a page with a list of reviews for target user
 
@@ -621,7 +635,7 @@ Requester declines a provider's bid
 
 `Trigger:` Provider selects to view map of tasks
 
-`Precondition:` nothing really
+`Precondition:`
 
 `Postcondition:` Provider is directed to a map with nearby tasks
 
@@ -737,7 +751,7 @@ System displays 'no bids' message of some sort
 
 `Trigger:` User presses on a map/nearby tasks button
 
-`Precondition:` None
+`Precondition:` 
 
 `Postcondition:` User is greeted with a 5km map of their area and nearby tasks
 
