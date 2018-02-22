@@ -249,7 +249,7 @@ Requester declines a provider's bid
 
 ##  10. Offline task management
 
-**US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.*
+**US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.**
 
 `Participators:` User 
 
@@ -719,8 +719,9 @@ Requester declines a provider's bid
 
 ***
 
-# drafts
-## . View photograph
+## 28. View photograph
+
+**US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.**
 
 `Participators:` Requester or Provider
 
@@ -740,6 +741,8 @@ Requester declines a provider's bid
 
 
 ***
+
+# drafts
 
 ## . Add geolocation
  
@@ -807,25 +810,3 @@ System displays 'no bids' message of some sort
 
 ***
 
-##  temp
-
-`Participators:`
-
-`Goal:`
-
-`Trigger:`
-
-`Precondition:`
-
-`Postcondition:`
-
-`Basic flow:`
-1. ...
-2. ...
-3. ...
-
-`Exceptions:`
-* ...
-* ...
-
-***
