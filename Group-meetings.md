@@ -15,3 +15,8 @@
 
 * Start and finished released planning 
 * Final adjustments on project part 2
+
+## February 22, 2018
+
+* Addressed feedback
+* Started UML class diagrams
