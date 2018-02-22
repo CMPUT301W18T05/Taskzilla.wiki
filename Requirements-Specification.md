@@ -62,6 +62,8 @@
 
 **US 01.01.03: As a task requester, I want the maximum length of the task description to be at least 300 characters.**
 
+**US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.**
+
 `Participators:` Requester
 
 `Goal:` Advertise task to bidders
@@ -212,6 +214,8 @@ Requester declines a provider's bid
 
 ## 8. View my requested tasks
 
+**US 05.04.01: As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.**
+
 **US 06.02.01: As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.**
 
 `Participators:` User
@@ -238,6 +242,8 @@ Requester declines a provider's bid
 ## 9. View selected task info
 
 **US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).**
+
+**US 05.05.01: As a task requester, I want to view the bids on one of my tasks.**
 
 `Participators:` User 
 
