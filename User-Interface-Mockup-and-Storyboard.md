@@ -8,20 +8,44 @@ This screen allows the user to search for a task by name or click the map icon i
 <hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
+add text
+<br />
+<hr />
 <img src="" width=150></img>
 <br />
+add text
+<br />
+<hr />
 
 ***
 The numbers on the following flows refer to a stage in the above storyboard.
