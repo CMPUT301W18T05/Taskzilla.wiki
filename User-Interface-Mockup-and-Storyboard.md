@@ -5,6 +5,7 @@
 <br />
 This screen allows the user to search for a task by name or click the map icon in the top right corner to view nearby tasks.
 <br />
+<hr />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
 <img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
