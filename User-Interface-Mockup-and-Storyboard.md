@@ -91,7 +91,7 @@ The numbers on the following flows refer to a stage in the above storyboard.
 ***
 
 ## 15. User login
-![](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true)
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=48></img>
 `Flow:` 1
 
 ***
