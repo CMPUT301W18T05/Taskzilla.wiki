@@ -1,23 +1,23 @@
 [View fullsize](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/mockup.png?raw=true)
 ![taskzilla storyboard](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/mockup.png?raw=true)
 
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/search.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/search.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/add_tasks.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks_requester.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/mytasks.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_task.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/login.png?raw=true" width=150></img>
 <br />
-<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=250></img>
+<img src="https://github.com/CMPUT301W18T05/Taskzilla/blob/master/screens/view_profile.png?raw=true" width=150></img>
 <br />
-<img src="" width=250></img>
+<img src="" width=150></img>
 <br />
 
 ***
