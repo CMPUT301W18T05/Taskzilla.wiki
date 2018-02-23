@@ -5,8 +5,8 @@
 3. add a task    1.1.1
 4. delete my task    1.4.1
 5. edit my task    1.3.1
-6. change status of task to requested/bidded/assigned/done.    2.2.1    7.1.1    7.2.1
-7. view my assigned tasks    1.2.1   6.1.1
+6. change status of task to requested/bidded/assigned/done.    2.2.1    5.06.01    7.1.1    7.2.1
+7. view my assigned tasks    6.1.1
 8. view my requested tasks    1.2.1   6.2.1   5.4.1
 9. view selected task details    2.1.1   5.5.1   9.2.1
 10. offline task management    8.1.1
@@ -16,7 +16,7 @@
 
 12. view other user's profile    3.3.1
 13. edit my profile    3.2.1
-14. create new profile    3.1.1
+14. create new profile    3.1.1   3.1.2   3.1.3
 15. user login    3.1.1
 16. view my profile    3.1.1
 
@@ -38,6 +38,7 @@
 25. view geo location details of task    10.1.1   10.2.1
 26. view map of tasks    10.3.1
 27. compress incoming photos greater than max size to max size    9.3.1
+28. view photograph    9.2.1
 
 ## add later?
 * change minimum bid for my task
