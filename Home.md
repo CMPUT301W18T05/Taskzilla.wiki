@@ -55,4 +55,4 @@ Team:
 
 1. [Addressing Feedback](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Addressing-Feedback)
 2. [Object-Oriented Analysis and Design](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Object-Oriented-Analysis-and-Design)
-3. [Unit Testing](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Unit-Testing)
+3. [Unit Testing](https://github.com/CMPUT301W18T05/Taskzilla/tree/master/app/src/androidTest/java/com/cmput301w18t05/taskzilla)
