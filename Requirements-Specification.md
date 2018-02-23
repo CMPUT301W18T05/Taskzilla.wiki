@@ -188,8 +188,6 @@ Requester declines a provider's bid
 
 ## 7. View my assigned tasks
 
-**US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.**
-
 **US 06.01.01: As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.**
 
 `Participators:` Provider
@@ -213,6 +211,8 @@ Requester declines a provider's bid
 ***
 
 ## 8. View my requested tasks
+
+**US 01.02.01: As a task requester, I want to view a list of my tasks, with their titles and statuses.**
 
 **US 05.04.01: As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.**
 
@@ -244,6 +244,8 @@ Requester declines a provider's bid
 **US 02.01.01: As a task requester or provider, I want to view all the details for a given task, including its title, description, status, and lowest bid so far (if any).**
 
 **US 05.05.01: As a task requester, I want to view the bids on one of my tasks.**
+
+**US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.**
 
 `Participators:` User 
 
@@ -661,6 +663,8 @@ Requester declines a provider's bid
 ***
 # Misc.
 ## 25. View geolocation details of a task
+
+**US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.**
 
 **US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.**
 
