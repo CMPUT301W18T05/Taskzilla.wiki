@@ -1,5 +1,5 @@
 ## Release Date
-![](https://i.imgur.com/s1E1tsN.png)
+![](https://i.imgur.com/GNy5uc1.png)
 ## Project Breakdown
 ![](https://i.imgur.com/YJ6FYDV.png)
 
