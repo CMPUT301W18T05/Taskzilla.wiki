@@ -20,3 +20,8 @@
 
 * Addressed feedback
 * Started UML class diagrams
+
+## February 23, 2018
+
+* Started and finished unit test cases for corresponding classes
+* Editted UML class diagram
