@@ -18,3 +18,21 @@
 ### Glossary and Information Sources
 
 * Ok.
+
+## Project Part 3
+
+### OOAD
+
+* The notation looks good. But you need to use MVC approach. Each activity (view) should have an associated controller, and in this case the controller will have most of the logic, the activity should handle only simple cases.
+
+
+* Notification Manager class doesn’t have types
+
+
+
+
+### Unit Testing
+
+
+* Looks good.
+
