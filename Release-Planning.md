@@ -1,7 +1,7 @@
 ## Release Date
-![](https://i.imgur.com/GNy5uc1.png)
+![](https://raw.githubusercontent.com/CMPUT301W18T05/Taskzilla/4d2a2933117473db191bbf55727a5151f9dde516/doc/Release%20Planning.jpg)
 ## Project Breakdown
-![](https://i.imgur.com/YJ6FYDV.png)
+![](https://raw.githubusercontent.com/CMPUT301W18T05/Taskzilla/4d2a2933117473db191bbf55727a5151f9dde516/doc/Project%20Breakdown.jpg)
 
 ## **Links to:**
 
