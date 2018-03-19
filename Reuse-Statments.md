@@ -4,4 +4,4 @@
 * [Fab button in Robotium](https://stackoverflow.com/questions/33125017/how-to-access-floatingactionmenu-and-floating-action-button-in-robotium)
 * [Visibility of layout](https://stackoverflow.com/questions/3465841/how-to-change-visibility-of-layout-programmatically)
 * [Display Alert Dialog and set buttons](https://stackoverflow.com/questions/2115758/how-do-i-display-an-alert-dialog-on-android)
-* [Decimals in Input](Taken from https://gist.github.com/gaara87/3607765)
+* [Decimals in Input](https://gist.github.com/gaara87/3607765)
