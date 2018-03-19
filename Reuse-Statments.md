@@ -1,0 +1,1 @@
+[Email validation](https://stackoverflow.com/questions/18463848/how-to-tell-if-a-random-string-is-an-email-address-or-something-else)
