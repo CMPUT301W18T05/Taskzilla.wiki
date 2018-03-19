@@ -25,3 +25,33 @@
 
 * Started and finished unit test cases for corresponding classes
 * Editted UML class diagram
+
+## March 5, 2018
+
+* Initial class stubs created
+
+## March 8, 2018
+
+* Elastic search started
+
+## March 11, 2018
+
+* Fragments created
+
+## March 12, 2018
+
+* Looking at feedback received
+* Basic server connectivity
+
+## March 17, 2018
+
+* Working prototype
+* Half of the functionalities implemented
+* Release planning updated
+
+## March 18, 2018
+
+* Addressed feedback - Updated UML
+* Intent testing completed
+* Bug fixing
+* Javadoc comments completed
