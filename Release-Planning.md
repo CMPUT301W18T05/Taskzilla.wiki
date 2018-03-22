@@ -1,5 +1,5 @@
 ## Release Date
-![](https://raw.githubusercontent.com/CMPUT301W18T05/Taskzilla/4d2a2933117473db191bbf55727a5151f9dde516/doc/Release%20Planning.jpg)
+![](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/Release%20Planning.jpg?raw=true)
 ## Project Breakdown
 ![](https://raw.githubusercontent.com/CMPUT301W18T05/Taskzilla/4d2a2933117473db191bbf55727a5151f9dde516/doc/Project%20Breakdown.jpg)
 
