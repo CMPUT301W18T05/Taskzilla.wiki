@@ -5,3 +5,4 @@
 * [Visibility of layout](https://stackoverflow.com/questions/3465841/how-to-change-visibility-of-layout-programmatically)
 * [Display Alert Dialog and set buttons](https://stackoverflow.com/questions/2115758/how-do-i-display-an-alert-dialog-on-android)
 * [Decimals in Input](https://gist.github.com/gaara87/3607765)
+* [Double click back to exit](https://stackoverflow.com/questions/8430805/clicking-the-back-button-twice-to-exit-an-activity)
