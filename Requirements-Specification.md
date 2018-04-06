@@ -767,9 +767,7 @@ Requester declines a provider's bid
 
 ***
 
-# drafts
-
-## . Add geolocation
+## 29. Add geolocation
  
 `Participators:` Requester
 
@@ -791,8 +789,7 @@ Requester declines a provider's bid
 
 ***
 
-
-## . View bids on task
+## 30. View bids on task
 
 `Participators:` User
 
