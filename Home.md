@@ -66,3 +66,18 @@ Team:
 5. [Object-Oriented Design](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Object-Oriented-Analysis-and-Design)
 6. [Release Planning](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Release-Planning)
 7. [Reuse Statement](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Reuse-Statments)
+
+## Project Part 5
+
+
+1. [Addressing Feedback](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Addressing-Feedback)
+2. [Code Base of Prototype](https://github.com/CMPUT301W18T05/Taskzilla/tree/master/app/src/main/java/com/cmput301w18t05/taskzilla)
+3. [Code Documentation](https://github.com/CMPUT301W18T05/Taskzilla/tree/master/app/src/main/java/com/cmput301w18t05/taskzilla)
+4. [Test Cases](https://github.com/CMPUT301W18T05/Taskzilla/tree/master/app/src/androidTest/java/com/cmput301w18t05/taskzilla)
+5. [Requirements Specification]()
+6. [Object-Oriented Design](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Object-Oriented-Analysis-and-Design)
+7. [Release Planning](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Release-Planning)
+8. [Reuse Statement](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Reuse-Statments)
+9. Demo Presentation - Done in the lab
+10. [Promotional Video]()
+
