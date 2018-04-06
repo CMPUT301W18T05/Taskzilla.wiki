@@ -735,7 +735,7 @@ Requester declines a provider's bid
 `Basic flow:`
 1. Requester tries to upload photo with file size greater than 65536 bytes
 2. System compresses photo to 65536 bytes
-3. System adds photo database under the approiate task
+3. System adds photo database under the appropriate task
 
 `Exceptions:`
 
@@ -812,7 +812,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## . Map of tasks
+## 31. Map of tasks
 
 `Participators:` User
 
@@ -820,7 +820,7 @@ System displays 'no bids' message of some sort
 
 `Trigger:` User presses on a map/nearby tasks button
 
-`Precondition:` 
+`Precondition:` Tasks exists
 
 `Postcondition:` User is greeted with a 5km map of their area and nearby tasks
 
@@ -831,4 +831,27 @@ System displays 'no bids' message of some sort
 `Exceptions:`
 
 ***
+
+# 32. Color Wheel
+
+`Participators:` User
+
+`Goal:` Change theme of app
+
+`Trigger:` Click on a button in the profile tab
+
+`Precondition:` User exists in system
+
+`Postcondition:` Users app theme is changed
+
+`Basic flow:`
+1. User clicks on button in profile fragment
+2. System displays options to choose from
+3. User selects change theme
+4. System pops up a color palette
+5. User chooses a color
+6. System returns to profile tab with the theme of the app changed
+
+`Exceptions:`
+
 
