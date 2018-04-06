@@ -832,7 +832,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-# 32. Color Wheel
+## 32. Color Wheel
 
 `Participators:` User
 
