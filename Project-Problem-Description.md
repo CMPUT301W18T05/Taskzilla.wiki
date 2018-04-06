@@ -1,4 +1,3 @@
-Project Problem Description
 Warning: This is subject to change!
 
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
@@ -20,11 +19,17 @@ Task Basics
 US 01.01.01
 As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested.
 
+US 01.01.02 (added 2018-02-14)
+As a task requester, I want the maximum length of the task title to be at least 30 characters.
+
+US 01.01.03 (added 2018-02-14)
+As a task requester, I want the maximum length of the task description to be at least 300 characters.
+
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 
-US 01.03.01
-As a task requester, I want to edit the details for any one of my tasks.
+US 01.03.01 (revised 2018-02-16)
+As a task requester, I want to edit the details for any one of my tasks with status: requested.
 
 US 01.04.01
 As a task requester, I want to delete a task of mine.
@@ -43,6 +48,12 @@ User Profile
 
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
+
+US 03.01.02 (added 2018-02-16)
+As a user, I want the maximum length of a username to be at least 8 characters.
+
+US 03.01.03 (added 2018-02-16)
+As a user, I want the contact information to include an email address and a phone number.
 
 US 03.02.01
 As a user, I want to edit the contact information in my profile.
@@ -75,11 +86,13 @@ As a task requester, I want to view a list of my tasks with status bidded, each 
 US 05.05.01
 As a task requester, I want to view the bids on one of my tasks.
 
-US 05.06.01
-As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and clearing any other bids on that task.
+US 05.06.01 (revised 2018-03-28)
+As a task requester, I want to accept a bid on one of my tasks, setting its status to assigned, and declining any other bids on that task.
 
-US 05.07.01
+US 05.07.01 (revised 2018-03-28)
 As a task requester, I want to decline a bid on one of my tasks.
+
+Declining may be done by marking the bid as such or hiding it.
 
 Task Assigned
 
@@ -94,8 +107,11 @@ Task Done
 US 07.01.01
 As a task requester, I want to set a task with status: assigned to have status: done, when it is completed.
 
-US 07.02.01
-As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.
+US 07.02.01 (revised 2018-03-28)
+As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed and there are no other bids on it.
+
+US 07.03.01 (added 2018-03-28)
+As a task requester, I want to set a task with status: assigned to have status: bidded, when it is not completed and there are other bids on it.
 
 Offline behavior
 
@@ -106,6 +122,9 @@ Photographs
 
 US 09.01.01
 As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.
+
+US 09.01.02 (added 2018-04-06)
+As a task requester, I want the maximum number of photographs that can be attached to a task to be at least 10.
 
 US 09.02.01
 As a task requester or provider, I want to view any attached photograph for a task.
