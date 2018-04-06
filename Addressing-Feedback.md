@@ -36,3 +36,10 @@
 
 * Looks good.
 
+
+## Project Part 4
+
+### Code Documentation
+
+* Commented code:
+  * Unnecessary multiple empty lines (6 lines), e.g. currentUser.java
