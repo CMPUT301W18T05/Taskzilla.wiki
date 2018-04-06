@@ -834,6 +834,8 @@ System displays 'no bids' message of some sort
 
 ## 32. Color Wheel
 
+"Wow" Factor: User can change the color of their app
+
 `Participators:` User
 
 `Goal:` Change theme of app
