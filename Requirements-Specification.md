@@ -321,6 +321,106 @@ Requester declines a provider's bid
 3.1 Throw a message saying they cannot attach more than 9 photos
 
 ***
+
+## 30. View bids on task
+
+`Participators:` User
+
+`Goal:` List all the bids on a task
+
+`Trigger:` User selects to view a task
+
+`Precondition:` Task exists
+
+`Postcondition:` System lists the bids on a task 
+
+`Basic flow:`
+1. User clicks to view a task
+2. System lists the bids on a task
+
+`Exceptions:`
+
+If no bids on the task
+System displays 'no bids' message of some sort
+
+***
+
+## 31. Map of tasks
+
+`Participators:` User
+
+`Goal:` User sees map of nearby tasks
+
+`Trigger:` User presses on a map/nearby tasks button
+
+`Precondition:` Tasks exists
+
+`Postcondition:` User is greeted with a 5km map of their area and nearby tasks
+
+`Basic flow:`
+1. Provider clicks Map/Nearby tasks button
+2. System obtains displays an interactive map with all nearby tasks
+
+`Exceptions:`
+
+***
+
+## 25. View geolocation details of a task
+
+**US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.**
+
+**US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.**
+
+`Participators:` User
+
+`Goal:` User can view a task location details on a full sized map
+
+`Trigger:` User taps on the minimap 
+
+`Precondition:` User are viewing details for a given task, there is geolocation details added to the task
+
+`Postcondition:` A full sized map with a pin(s) dropped at the task location is displayed
+
+`Basic flow:`
+1. User taps on the minimap
+2. System retrieves location details about task
+3. System displays full sized map with pin(s) 
+
+`Exceptions:`
+
+1. If there is no location details about a task <br></br>
+1.1 No minimap is displayed
+3. If user has location services on then <br></br>
+3.1 Also have an indicator of the user's location
+
+***
+
+##  26. View map of tasks
+
+**US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
+
+`Participators:` Provider
+
+`Goal:` Provider sees a map of nearby tasks
+
+`Trigger:` Provider selects to view map of tasks
+
+`Precondition:`
+
+`Postcondition:` Provider is directed to a map with nearby tasks
+
+`Basic flow:`
+1. User selects to view map of tasks
+2. System directs Provider to a new page with a map with nearby tasks pinned
+
+`Exceptions:`
+
+2. Only tasks within 5km of the Provider's current location is shown
+2. If user has location services turned off
+2.1 Throw a message telling them to turn it on
+
+***
+
 # User profile management
 ## 12. View other profiles
 
@@ -661,62 +761,8 @@ Requester declines a provider's bid
 `Exceptions:`
 
 ***
-# Misc.
-## 25. View geolocation details of a task
 
-**US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.**
-
-**US 10.02.01: As a task requester or provider, I want to view any geo location for a task, on a map.**
-
-`Participators:` User
-
-`Goal:` User can view a task location details on a full sized map
-
-`Trigger:` User taps on the minimap 
-
-`Precondition:` User are viewing details for a given task, there is geolocation details added to the task
-
-`Postcondition:` A full sized map with a pin(s) dropped at the task location is displayed
-
-`Basic flow:`
-1. User taps on the minimap
-2. System retrieves location details about task
-3. System displays full sized map with pin(s) 
-
-`Exceptions:`
-
-1. If there is no location details about a task <br></br>
-1.1 No minimap is displayed
-3. If user has location services on then <br></br>
-3.1 Also have an indicator of the user's location
-
-***
-
-##  26. View map of tasks
-
-**US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
-
-`Participators:` Provider
-
-`Goal:` Provider sees a map of nearby tasks
-
-`Trigger:` Provider selects to view map of tasks
-
-`Precondition:`
-
-`Postcondition:` Provider is directed to a map with nearby tasks
-
-`Basic flow:`
-1. User selects to view map of tasks
-2. System directs Provider to a new page with a map with nearby tasks pinned
-
-`Exceptions:`
-
-2. Only tasks within 5km of the Provider's current location is shown
-2. If user has location services turned off
-2.1 Throw a message telling them to turn it on
-
-***
+# Photographs
 
 ##  27. Compress incoming photos
 
@@ -764,8 +810,9 @@ Requester declines a provider's bid
 
 `Exceptions:`
 
-
 ***
+
+# Geolocation and Maps.
 
 ## 29. Add geolocation
  
@@ -784,49 +831,6 @@ Requester declines a provider's bid
 2. System displays a map centered on the Requester's current location
 3. Requester scrolls through the map and selects a location
 4. System adds a minimap centered around the selected location to the details of the task
-
-`Exceptions:`
-
-***
-
-## 30. View bids on task
-
-`Participators:` User
-
-`Goal:` List all the bids on a task
-
-`Trigger:` User selects to view a task
-
-`Precondition:` Task exists
-
-`Postcondition:` System lists the bids on a task 
-
-`Basic flow:`
-1. User clicks to view a task
-2. System lists the bids on a task
-
-`Exceptions:`
-
-If no bids on the task
-System displays 'no bids' message of some sort
-
-***
-
-## 31. Map of tasks
-
-`Participators:` User
-
-`Goal:` User sees map of nearby tasks
-
-`Trigger:` User presses on a map/nearby tasks button
-
-`Precondition:` Tasks exists
-
-`Postcondition:` User is greeted with a 5km map of their area and nearby tasks
-
-`Basic flow:`
-1. Provider clicks Map/Nearby tasks button
-2. System obtains displays an interactive map with all nearby tasks
 
 `Exceptions:`
 
