@@ -96,62 +96,56 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ***
 
-##  10. Offline task management
-<br />
+## 10. View bids on task
 
-`Flow:` 
-
-***
-
-## 11. Attach photograph
-<br />
-
-`Flow:` 1 --> 2 --> 4 --> 10 --> tap add photo
+`Flow:` 1 --> 2 --> 4 --> 12 
 
 ***
+
 # User profile management
-## 12. View other profiles
+## 11. View other profiles
 
 `Flow:` Anywhere there is a username --> 15.
 
 ***
 
-## 13. Edit profile
+## 12. Edit profile
 
 `Flow:` 1 --> 2 --> 9 --> 3
 
 ***
 
-## 14. Create new profile
+## 13. Create new profile
 
 `Flow:` 1 --> 3
 
 ***
 
-## 15. User login
+## 14. User login
 `Flow:` 1
 
 ***
 
-##  16. View my profile
+##  15. View my profile
 
 `Flow:` 1 --> 2 --> 9
 
 ***
+
 # Bid management
-## 17. Bid/rebid on task
+## 16. Bid/rebid on task
 
 `Flow:` 1 --> 2 --> 7 --> 8 --> 6 --> 14
 
 ***
 
-## 18. View my bids
+## 17. View my bids
 
 `Flow:` 1 --> 2 --> 4 --> 16
 
 ***
 
-## 19. Notify bid accepted
+## 18. Notify bid accepted
 
 `Flow:` 
 
@@ -205,6 +199,13 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ***
 
+##  10. Offline task management
+<br />
+
+`Flow:` 
+
+***
+
 # drafts
 ## . View photograph
 
@@ -219,10 +220,10 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ***
 
+## 11. Attach photograph
+<br />
 
-## . View bids on task
-
-`Flow:` 1 --> 2 --> 4 --> 12 
+`Flow:` 1 --> 2 --> 4 --> 10 --> tap add photo
 
 ***
 
