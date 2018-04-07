@@ -484,32 +484,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 18. Notify bid accepted
-
-**"Wow" Factor: Provider notified when their bid has been accepted by the requester.**
-
-`Participators:` Provider
-
-`Goal:` Notify the Provider that their bid has been accepted by the Requester
-
-`Trigger:` Requester accepts the Providers bid
-
-`Precondition:` Provider has bid on the task
-
-`Postcondition:` Notification on the Provider's device that the bid has been accepted
-
-`Basic flow:`
-1. Requester accepts Provider's bid
-2. System sends notification to the Provider's device
-
-`Exceptions:`
-
-2. If Provider disables notifications <br></br>
-2.1 No notifications is sent to Provider's device
-
-***
-
-## 19. Accept bid on my task
+## 18. Accept bid on my task
 
 **US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, ..., and clearing any other bids on that task.**
 
@@ -532,7 +507,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 20. Decline bid on my task
+## 19. Decline bid on my task
 
 **US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.**
 
@@ -559,7 +534,7 @@ System displays 'no bids' message of some sort
 
 # Photographs
 
-## 21. Attach photograph
+## 20. Attach photograph
 
 **US 09.01.01: As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.**
 
@@ -588,7 +563,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-##  22. Compress incoming photos
+##  21. Compress incoming photos
 
 **US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.**
 
@@ -614,7 +589,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 23. View photograph
+## 22. View photograph
 
 **US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.**
 
@@ -638,7 +613,7 @@ System displays 'no bids' message of some sort
 
 # Geolocation and Maps
 
-##  24. View map of tasks
+##  23. View map of tasks
 
 **US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
 
@@ -665,7 +640,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 25. View geolocation details of a task
+## 24. View geolocation details of a task
 
 **US 10.01.01: As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.**
 
@@ -695,7 +670,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 26. Add geolocation
+## 25. Add geolocation
  
 `Participators:` Requester
 
@@ -719,7 +694,7 @@ System displays 'no bids' message of some sort
 
 # Offline Management
 
-##  27. Offline task management
+## 26. Offline task management
 
 **US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.**
 
@@ -748,7 +723,7 @@ System displays 'no bids' message of some sort
 
 # Notifications
 
-##  28. User notified when someone bids on their tasks
+##  27. User notified when someone bids on their tasks
 
 `Participators:` Requester
 
@@ -769,7 +744,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-##  29. User notified when bid is accepted/declined
+##  28. User notified when bid is accepted/declined
 
 `Participators:` Provider
 
@@ -790,7 +765,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-##  30. User notified when task bidded on is deleted
+##  29. User notified when task bidded on is deleted
 
 `Participators:` Provider
 
@@ -813,7 +788,7 @@ System displays 'no bids' message of some sort
 
 # Wow Factors
 
-## 31. Write Review for target user 
+## 30. Write Review for target user 
 
 **"Wow" Factor: User able to rate and write a review for another after task done. Both a provider rating and a requester rating**
 
@@ -842,7 +817,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 32. View reviews of target user 
+## 31. View reviews of target user 
 
 **"Wow" Factor: A user is able to see another user's rating and reviews.**
 
@@ -865,7 +840,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 33. View my reviews
+## 32. View my reviews
 
 **"Wow" Factor: A user is able to view their own reviews.**
 
@@ -888,7 +863,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 34. Color Wheel
+## 33. Color Wheel
 
 "Wow" Factor: User can change the color of their app
 
