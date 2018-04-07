@@ -22,39 +22,38 @@
 ## Bid management
 
 16. bid/rebid on task    5.1.1
-17. view my bids     5.2.1
-18. Notify bid accepted      
-19. accept a bid on my task    5.6.1
-20. decline a task provider's bid    5.7.1
+17. view my bids     5.2.1    
+18. accept a bid on my task    5.6.1
+19. decline a task provider's bid    5.7.1
 
 ## Photographs
 
-21. attach photo to task details     9.1.1
-22. compress incoming photos greater than max size to max size    9.3.1
-23. view photograph    9.2.1
+20. attach photo to task details     9.1.1
+21. compress incoming photos greater than max size to max size    9.3.1
+22. view photograph    9.2.1
 
 ## Geolocation and Maps
 
-24. view map of tasks    10.3.1
-25. view geolocation details of a task    10.1.1   10.2.1
-26. add geolocation
+23. view map of tasks    10.3.1
+24. view geolocation details of a task    10.1.1   10.2.1
+25. add geolocation
 
 ## Offline Management
 
-27. offline task management    8.1.1
+26. offline task management    8.1.1
 
 ## Notifications
 
-28. user notified when someone bids on their tasks    5.3.1
-29. user notified when bid is accepted/declined
-30. user notified when task bidded on is deleted
+27. user notified when someone bids on their tasks    5.3.1
+28. user notified when bid is accepted/declined
+29. user notified when task bidded on is deleted
 
 ## Wow Factors
 
-31. write a review for target user
-32. view reviews of target user
-33. view own reviews
-34. Color Wheel
+30. write a review for target user
+31. view reviews of target user
+32. view own reviews
+33. Color Wheel
  
 
 ## add later?
