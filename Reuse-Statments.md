@@ -14,8 +14,8 @@
 
 * [Gallery Image in Imageview](https://stackoverflow.com/questions/38352148/get-image-from-the-gallery-and-show-in-imageview)
 
-*[Refresh Fragment on switch](https://stackoverflow.com/questions/41655797/refresh-fragment-when-change-between-tabs?noredirect=1&lq=1)
+* [Refresh Fragment on switch](https://stackoverflow.com/questions/41655797/refresh-fragment-when-change-between-tabs?noredirect=1&lq=1)
 
-*[Notification Channels](https://code.tutsplus.com/tutorials/android-o-how-to-use-notification-channels--cms-28616)
+* [Notification Channels](https://code.tutsplus.com/tutorials/android-o-how-to-use-notification-channels--cms-28616)
 
-*[Java Bitmap to Byte Array](https://stackoverflow.com/questions/4989182/converting-java-bitmap-to-byte-array)
+* [Java Bitmap to Byte Array](https://stackoverflow.com/questions/4989182/converting-java-bitmap-to-byte-array)
