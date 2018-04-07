@@ -746,9 +746,74 @@ System displays 'no bids' message of some sort
 
 ***
 
+# Notifications
+
+##  28. User notified when someone bids on their tasks
+
+`Participators:` Task Requester
+
+`Goal:` User is notified when someone else bids on their tasks
+
+`Trigger:` When a task provider bids on your task
+
+`Precondition:` Task exists
+
+`Postcondition:` Task requester is notified of a bid on their task
+
+`Basic flow:`
+1. User is online
+2. Another user bids on task
+3. System sends notification to user
+
+`Exceptions:`
+
+***
+
+##  29. User notified when bid is accepted/declined
+
+`Participators:` Task Provider
+
+`Goal:` User is notified when task requester accepts/declines bid
+
+`Trigger:` When a task requester accepts/declines bid
+
+`Precondition:` Task exists
+
+`Postcondition:` Task Provider is notified if their bid was accepted/declined
+
+`Basic flow:`
+1. User is online
+2. Task requester accepts/declines bid
+3. System sends notification to user
+
+`Exceptions:`
+
+***
+
+##  30. User notified when task bidded on is deleted
+
+`Participators:` Task Provider
+
+`Goal:` User is notified when task requester deletes their task
+
+`Trigger:` When a task requester deletes task
+
+`Precondition:` Task exists
+
+`Postcondition:` Task provider is notified of their bid being cancelled and task deleted
+
+`Basic flow:`
+1. User is online
+2. Task Requester deletes task
+3. System sends notification to user
+
+`Exceptions:`
+
+***
+
 # Wow Factors
 
-## 28. Write Review for target user 
+## 31. Write Review for target user 
 
 **"Wow" Factor: User able to rate and write a review for another after task done. Both a provider rating and a requester rating**
 
@@ -777,7 +842,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 29. View reviews of target user 
+## 32. View reviews of target user 
 
 **"Wow" Factor: A user is able to see another user's rating and reviews.**
 
@@ -800,7 +865,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 30. View my reviews
+## 33. View my reviews
 
 **"Wow" Factor: A user is able to view their own reviews.**
 
@@ -823,7 +888,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 31. Color Wheel
+## 34. Color Wheel
 
 "Wow" Factor: User can change the color of their app
 
