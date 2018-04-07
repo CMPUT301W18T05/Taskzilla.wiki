@@ -1,8 +1,7 @@
 ***
-# Task management
-## 1. List all tasks
+# Task Management
 
-**"Wow" Factor: User views a list of all tasks listed in order.**
+## 1. List all tasks
 
 `Participators:` User
 
@@ -266,34 +265,301 @@ Requester declines a provider's bid
 
 ***
 
-##  10. Offline task management
+## 10. View bids on task
 
-**US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.**
+`Participators:` User
 
-`Participators:` User 
+`Goal:` List all the bids on a task
 
-`Goal:` User can create/edit/delete/bid/accept bids and tasks while offline and once user is online the database is updated
+`Trigger:` User selects to view a task
 
-`Trigger:` When user is offline and create/edit/delete/bid/accept bids and tasks and goes online
+`Precondition:` Task exists
 
-`Precondition:` the bids and tasks the user edits are valid and exists 
-
-`Postcondition:` the tasks and bids the user edited are updated in the database 
+`Postcondition:` System lists the bids on a task 
 
 `Basic flow:`
-1. User is offline
-2. User create/edit/delete/bid/accept bids and tasks
-3. User goes online
-4. System updates database with everything that was changed
+1. User clicks to view a task
+2. System lists the bids on a task
 
 `Exceptions:`
 
-3. If user used some underhand edits while offline and tries to update the database <br></br>
-3.1 then throw a warning
+If no bids on the task
+System displays 'no bids' message of some sort
 
 ***
 
-## 11. Attach photograph
+# User Profile Management
+
+## 11. View other profiles
+
+**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
+
+`Participators:` User, target user
+
+`Goal:` User sees target user's profile details
+
+`Trigger:` User selects to view target user's profile
+
+`Precondition:` Target user's profile exists
+
+`Postcondition:` User is directed to target user's profile page
+
+`Basic flow:`
+1. User selects to view target user's profile
+2. System directs User to target user's profile page
+
+`Exceptions:`
+
+1. If target user's account no longer exists <br></br>
+1.1 Throw an error saying so
+
+***
+
+## 12. Edit profile
+
+**US 03.02.01: As a user, I want to edit the contact information in my profile.**
+
+`Participators:` User
+
+`Goal:` Let the user edit their profile info
+
+`Trigger:` Edit profile button is clicked
+
+`Precondition:` User must have an existing profile and be logged in
+
+`Postcondition:` User’s profile info is edited
+
+`Basic flow:`
+1. User clicks on the edit profile button
+2. System navigates the user the edit profile page
+3. User edits the fields they wish to change
+4. User clicks on a button to finalized their updates
+5. System updates their profile with with database
+
+`Exceptions:`
+
+4. If some fields are incorrectly filled <br></br>
+4.1 Throw a message saying they must fill each fields correctly
+
+***
+
+## 13. Create new profile
+
+**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
+
+**US 03.01.02:As a user, I want the maximum length of a username to be at least 8 characters.**
+
+**US 03.01.03:As a user, I want the contact information to include an email address and a phone number.**
+
+`Participators:` User
+
+`Goal:` Create new profile
+
+`Trigger:` User clicks 'Sign Up' button
+
+`Precondition:` 
+
+`Postcondition:` Profile is created
+
+`Basic flow:`
+1. User taps 'Sign Up'
+2. System directs user to a page to fill out info
+3. User fills in info 
+4. User selects "Create Profile"
+5. System creates new profile in database
+6. System logs user in
+
+`Exceptions:`
+
+4. If user does not fill out all required info <br></br>
+4.1 System throws a message telling the user to fill out required info
+3. If user inserts unallowed characters/too many characters in text boxes <br></br>
+3.1 System throws a message telling user to make changes
+
+***
+
+## 14. User login
+
+**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
+
+`Participators:` User
+
+`Goal:` Let the user log into their account
+
+`Trigger:` Login button is clicked
+
+`Precondition:` User has an account, login info provided, user is at the main login page
+
+`Postcondition:` User is logged in to their account and their information loaded
+
+`Basic flow:`
+
+1. User fills in login info
+2. User clicks on the login button
+3. System verifies user login info with database
+4. System directs user to the main page
+
+`Exceptions:`
+
+2. If there is no account with the provided login information <br></br>
+2.1 System displays an error <br></br>
+2.2 System stays at login page 
+
+***
+
+##  15. View my profile
+
+**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
+
+`Participators:` User
+
+`Goal:` User is directed to their profile page
+
+`Trigger:` User selects to view their profile
+
+`Precondition:` User is logged in
+
+`Postcondition:` System directs user to their profile page 
+
+`Basic flow:`
+1. User selects to view their profile
+2. System retrieves details about user from database 
+3. System directs user to a new page with user's profile details
+
+`Exceptions:`
+
+***
+
+# Bid Management
+
+## 16. Bid/rebid on task
+
+**US 05.01.01: As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.**
+
+`Participators:` Provider
+
+`Goal:` A new bid is added to task under Provider's name
+
+`Trigger:` Provider clicks on the 'bid' button in one of the task
+
+`Precondition:` The task status is requested or bidded
+
+`Postcondition:` Bid has been placed on the task
+
+`Basic flow:`
+1. Provider taps 'bid' on a task
+2. System prompts Provider to place a bid and a comment
+3. Provider fills details appropriately
+4. System places bid on task
+
+`Exceptions:`
+
+3. If Provider bids a negative value <br></br>
+3.1 System throw a message telling them to change it
+
+***
+
+## 17. View my bids
+
+**US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.**
+
+`Participators:` Provider
+
+`Goal:` Provider sees their bids on tasks
+
+`Trigger:` Provider selects to view their bids 
+
+`Precondition:` 
+
+`Postcondition:` Provider is directed to a page with a list with their bids on tasks
+
+`Basic flow:`
+1. Provider selects to view their bids 
+2. System directs Provider is directed to a page with a list with their bids on tasks
+
+`Exceptions:`
+
+1. If user does not have any bids <br></br>
+1.1 Display a message saying so
+
+***
+
+## 18. Notify bid accepted
+
+**"Wow" Factor: Provider notified when their bid has been accepted by the requester.**
+
+`Participators:` Provider
+
+`Goal:` Notify the Provider that their bid has been accepted by the Requester
+
+`Trigger:` Requester accepts the Providers bid
+
+`Precondition:` Provider has bid on the task
+
+`Postcondition:` Notification on the Provider's device that the bid has been accepted
+
+`Basic flow:`
+1. Requester accepts Provider's bid
+2. System sends notification to the Provider's device
+
+`Exceptions:`
+
+2. If Provider disables notifications <br></br>
+2.1 No notifications is sent to Provider's device
+
+***
+
+## 19. Accept bid on my task
+
+**US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, ..., and clearing any other bids on that task.**
+
+`Participators:` Requester
+
+`Goal:` Accept the bid of a Provider
+
+`Trigger:` Requester clicks accept bid button
+
+`Precondition:` A Provider has a bid on the Requested
+
+`Postcondition:` Close bidding on the task and change status of task to assigned
+
+`Basic flow:`
+1. Requester clicks accept bid button
+2. System prompts Requester to review details and verify if they are certain
+3. System changes task status to assigned
+
+`Exceptions:`
+
+***
+
+## 20. Decline bid on my task
+
+**US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.**
+
+`Participators:` Requester
+
+`Goal:` Decline bid of a Provider
+
+`Trigger:` Requester clicks decline bid button
+
+`Precondition:` A Provider has a bid on the Requested
+
+`Postcondition:` Kick the Provider out of bidding and delete bid
+
+`Basic flow:`
+1. Provider clicks decline bid button
+2. System deletes bid 
+
+`Exceptions:`
+
+2. If there are no other bidders <br></br>
+2.1 The task status changes back to requested
+
+***
+
+# Photographs
+
+## 21. Attach photograph
 
 **US 09.01.01: As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine.**
 
@@ -322,30 +588,57 @@ Requester declines a provider's bid
 
 ***
 
-## 30. View bids on task
+##  22. Compress incoming photos
 
-`Participators:` User
+**US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.**
 
-`Goal:` List all the bids on a task
+`Participators:` Requester 
 
-`Trigger:` User selects to view a task
+`Goal:` Incoming photos greater than 65536 bytes are compressed to 65536 bytes
 
-`Precondition:` Task exists
+`Trigger:` Requester uploads photo with file size greater than 65536 bytes 
 
-`Postcondition:` System lists the bids on a task 
+`Precondition:` Number of existing photos not greater than 9
+
+`Postcondition:` Uploaded photo compressed to 65536 bytes and added to database 
 
 `Basic flow:`
-1. User clicks to view a task
-2. System lists the bids on a task
+1. Requester tries to upload photo with file size greater than 65536 bytes
+2. System compresses photo to 65536 bytes
+3. System adds photo database under the appropriate task
 
 `Exceptions:`
 
-If no bids on the task
-System displays 'no bids' message of some sort
+1. If the photo is under 65536 bytes 
+1.1 Nothing happens
 
 ***
 
-## 31. Map of tasks
+## 23. View photograph
+
+**US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.**
+
+`Participators:` Requester or Provider
+
+`Goal:` Requester or Provider can view full sized photographs
+
+`Trigger:` Requester or Provider taps on a thumbnail for a photograph
+
+`Precondition:` Requester or Provider are viewing all details for a given task, There is at least one photograph attached to the task
+
+`Postcondition:` The full sized photograph is displayed
+
+`Basic flow:`
+1. Requester or Provider taps on a thumbnail for a photograph
+2. The full sized photograph is displayed
+
+`Exceptions:`
+
+***
+
+# Geolocation and Maps
+
+## 24. Map of tasks
 
 `Participators:` User
 
@@ -421,273 +714,60 @@ System displays 'no bids' message of some sort
 
 ***
 
-# User profile management
-## 12. View other profiles
-
-**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
-
-`Participators:` User, target user
-
-`Goal:` User sees target user's profile details
-
-`Trigger:` User selects to view target user's profile
-
-`Precondition:` Target user's profile exists
-
-`Postcondition:` User is directed to target user's profile page
-
-`Basic flow:`
-1. User selects to view target user's profile
-2. System directs User to target user's profile page
-
-`Exceptions:`
-
-1. If target user's account no longer exists <br></br>
-1.1 Throw an error saying so
-
-***
-
-## 13. Edit profile
-
-**US 03.02.01: As a user, I want to edit the contact information in my profile.**
-
-`Participators:` User
-
-`Goal:` Let the user edit their profile info
-
-`Trigger:` Edit profile button is clicked
-
-`Precondition:` User must have an existing profile and be logged in
-
-`Postcondition:` User’s profile info is edited
-
-`Basic flow:`
-1. User clicks on the edit profile button
-2. System navigates the user the edit profile page
-3. User edits the fields they wish to change
-4. User clicks on a button to finalized their updates
-5. System updates their profile with with database
-
-`Exceptions:`
-
-4. If some fields are incorrectly filled <br></br>
-4.1 Throw a message saying they must fill each fields correctly
-
-***
-
-## 14. Create new profile
-
-**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
-
-**US 03.01.02:As a user, I want the maximum length of a username to be at least 8 characters.**
-
-**US 03.01.03:As a user, I want the contact information to include an email address and a phone number.**
-
-`Participators:` User
-
-`Goal:` Create new profile
-
-`Trigger:` User clicks 'Sign Up' button
-
-`Precondition:` 
-
-`Postcondition:` Profile is created
-
-`Basic flow:`
-1. User taps 'Sign Up'
-2. System directs user to a page to fill out info
-3. User fills in info 
-4. User selects "Create Profile"
-5. System creates new profile in database
-6. System logs user in
-
-`Exceptions:`
-
-4. If user does not fill out all required info <br></br>
-4.1 System throws a message telling the user to fill out required info
-3. If user inserts unallowed characters/too many characters in text boxes <br></br>
-3.1 System throws a message telling user to make changes
-
-***
-
-## 15. User login
-
-**US 03.01.01: As a user, I want a profile with a unique username and my contact information.**
-
-`Participators:` User
-
-`Goal:` Let the user log into their account
-
-`Trigger:` Login button is clicked
-
-`Precondition:` User has an account, login info provided, user is at the main login page
-
-`Postcondition:` User is logged in to their account and their information loaded
-
-`Basic flow:`
-
-1. User fills in login info
-2. User clicks on the login button
-3. System verifies user login info with database
-4. System directs user to the main page
-
-`Exceptions:`
-
-2. If there is no account with the provided login information <br></br>
-2.1 System displays an error <br></br>
-2.2 System stays at login page 
-
-***
-
-##  16. View my profile
-
-**US 03.03.01: As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.**
-
-`Participators:` User
-
-`Goal:` User is directed to their profile page
-
-`Trigger:` User selects to view their profile
-
-`Precondition:` User is logged in
-
-`Postcondition:` System directs user to their profile page 
-
-`Basic flow:`
-1. User selects to view their profile
-2. System retrieves details about user from database 
-3. System directs user to a new page with user's profile details
-
-`Exceptions:`
-
-***
-# Bid management
-## 17. Bid/rebid on task
-
-**US 05.01.01: As a task provider, I want to make a bid on a given task with status: requested or bidded, using a monetary amount.**
-
-`Participators:` Provider
-
-`Goal:` A new bid is added to task under Provider's name
-
-`Trigger:` Provider clicks on the 'bid' button in one of the task
-
-`Precondition:` The task status is requested or bidded
-
-`Postcondition:` Bid has been placed on the task
-
-`Basic flow:`
-1. Provider taps 'bid' on a task
-2. System prompts Provider to place a bid and a comment
-3. Provider fills details appropriately
-4. System places bid on task
-
-`Exceptions:`
-
-3. If Provider bids a negative value <br></br>
-3.1 System throw a message telling them to change it
-
-***
-
-## 18. View my bids
-
-**US 05.02.01: As a task provider, I want to view a list of tasks that I have bidded on, each with its task requester username, title, status, lowest bid so far, and my bid.**
-
-`Participators:` Provider
-
-`Goal:` Provider sees their bids on tasks
-
-`Trigger:` Provider selects to view their bids 
-
-`Precondition:` 
-
-`Postcondition:` Provider is directed to a page with a list with their bids on tasks
-
-`Basic flow:`
-1. Provider selects to view their bids 
-2. System directs Provider is directed to a page with a list with their bids on tasks
-
-`Exceptions:`
-
-1. If user does not have any bids <br></br>
-1.1 Display a message saying so
-
-***
-
-## 19. Notify bid accepted
-
-**"Wow" Factor: Provider notified when their bid has been accepted by the requester.**
-
-`Participators:` Provider
-
-`Goal:` Notify the Provider that their bid has been accepted by the Requester
-
-`Trigger:` Requester accepts the Providers bid
-
-`Precondition:` Provider has bid on the task
-
-`Postcondition:` Notification on the Provider's device that the bid has been accepted
-
-`Basic flow:`
-1. Requester accepts Provider's bid
-2. System sends notification to the Provider's device
-
-`Exceptions:`
-
-2. If Provider disables notifications <br></br>
-2.1 No notifications is sent to Provider's device
-
-***
-
-## 20. Accept bid on my task
-
-**US 05.06.01: As a task requester, I want to accept a bid on one of my tasks, ..., and clearing any other bids on that task.**
-
+## 27. Add geolocation
+ 
 `Participators:` Requester
 
-`Goal:` Accept the bid of a Provider
+`Goal:` Requester adds a location to the details of the task
 
-`Trigger:` Requester clicks accept bid button
+`Trigger:` Requester chooses to add a location detail when editing/creating their task
 
-`Precondition:` A Provider has a bid on the Requested
+`Precondition:` Requester has added a task
 
-`Postcondition:` Close bidding on the task and change status of task to assigned
+`Postcondition:` The specified location is added to the details of the task
 
 `Basic flow:`
-1. Requester clicks accept bid button
-2. System prompts Requester to review details and verify if they are certain
-3. System changes task status to assigned
+1. Requester selects the "Add Location" option while editing their task
+2. System displays a map centered on the Requester's current location
+3. Requester scrolls through the map and selects a location
+4. System adds a minimap centered around the selected location to the details of the task
 
 `Exceptions:`
 
 ***
 
-## 21. Decline bid on my task
+# Offline Management
 
-**US 05.07.01: As a task requester, I want to decline a bid on one of my tasks.**
+##  28. Offline task management
 
-`Participators:` Requester
+**US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.**
 
-`Goal:` Decline bid of a Provider
+`Participators:` User 
 
-`Trigger:` Requester clicks decline bid button
+`Goal:` User can create/edit/delete/bid/accept bids and tasks while offline and once user is online the database is updated
 
-`Precondition:` A Provider has a bid on the Requested
+`Trigger:` When user is offline and create/edit/delete/bid/accept bids and tasks and goes online
 
-`Postcondition:` Kick the Provider out of bidding and delete bid
+`Precondition:` the bids and tasks the user edits are valid and exists 
+
+`Postcondition:` the tasks and bids the user edited are updated in the database 
 
 `Basic flow:`
-1. Provider clicks decline bid button
-2. System deletes bid 
+1. User is offline
+2. User create/edit/delete/bid/accept bids and tasks
+3. User goes online
+4. System updates database with everything that was changed
 
 `Exceptions:`
 
-2. If there are no other bidders <br></br>
-2.1 The task status changes back to requested
+3. If user used some underhand edits while offline and tries to update the database <br></br>
+3.1 then throw a warning
 
 ***
-# Review management
-## 22. Write Review for target user 
+
+# Wow Factors
+
+## 29. Write Review for target user 
 
 **"Wow" Factor: User able to rate and write a review for another after task done. Both a provider rating and a requester rating**
 
@@ -716,7 +796,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 23. View reviews of target user 
+## 30. View reviews of target user 
 
 **"Wow" Factor: A user is able to see another user's rating and reviews.**
 
@@ -739,7 +819,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 24. View my reviews
+## 31. View my reviews
 
 **"Wow" Factor: A user is able to view their own reviews.**
 
@@ -757,80 +837,6 @@ System displays 'no bids' message of some sort
 1. User selects to see their own reviews
 2. System retrieves reviews from database 
 3. System directs user to a new page where they can see their own reviews
-
-`Exceptions:`
-
-***
-
-# Photographs
-
-##  27. Compress incoming photos
-
-**US 09.03.01: As a sys admin, I want each photograph to be under 65536 bytes in size.**
-
-`Participators:` Requester 
-
-`Goal:` Incoming photos greater than 65536 bytes are compressed to 65536 bytes
-
-`Trigger:` Requester uploads photo with file size greater than 65536 bytes 
-
-`Precondition:` Number of existing photos not greater than 9
-
-`Postcondition:` Uploaded photo compressed to 65536 bytes and added to database 
-
-`Basic flow:`
-1. Requester tries to upload photo with file size greater than 65536 bytes
-2. System compresses photo to 65536 bytes
-3. System adds photo database under the appropriate task
-
-`Exceptions:`
-
-1. If the photo is under 65536 bytes 
-1.1 Nothing happens
-
-***
-
-## 28. View photograph
-
-**US 09.02.01: As a task requester or provider, I want to view any attached photograph for a task.**
-
-`Participators:` Requester or Provider
-
-`Goal:` Requester or Provider can view full sized photographs
-
-`Trigger:` Requester or Provider taps on a thumbnail for a photograph
-
-`Precondition:` Requester or Provider are viewing all details for a given task, There is at least one photograph attached to the task
-
-`Postcondition:` The full sized photograph is displayed
-
-`Basic flow:`
-1. Requester or Provider taps on a thumbnail for a photograph
-2. The full sized photograph is displayed
-
-`Exceptions:`
-
-***
-
-# Geolocation and Maps.
-
-## 29. Add geolocation
- 
-`Participators:` Requester
-
-`Goal:` Requester adds a location to the details of the task
-
-`Trigger:` Requester chooses to add a location detail when editing/creating their task
-
-`Precondition:` Requester has added a task
-
-`Postcondition:` The specified location is added to the details of the task
-
-`Basic flow:`
-1. Requester selects the "Add Location" option while editing their task
-2. System displays a map centered on the Requester's current location
-3. Requester scrolls through the map and selects a location
-4. System adds a minimap centered around the selected location to the details of the task
 
 `Exceptions:`
 
@@ -859,5 +865,12 @@ System displays 'no bids' message of some sort
 6. System returns to profile tab with the theme of the app changed
 
 `Exceptions:`
+
+***
+
+
+
+
+
 
 
