@@ -139,97 +139,103 @@ The numbers on the following flows refer to a stage in the above storyboard.
 
 ***
 
-## 17. View my bids
-
-`Flow:` 1 --> 2 --> 4 --> 16
-
-***
-
-## 18. Notify bid accepted
-
-`Flow:` 
-
-***
-
-## 20. Accept bid on my task
+## 17. Accept bid on my task
 
 `Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
 
-## 21. Decline bid on my task
+## 19. Decline bid on my task
 
 `Flow:` 1 --> 2 --> 4 --> 12 --> 13
 
 ***
-# Review management
-## 22. Write Review for target user 
 
-`Flow:` 
-
-***
-
-## 23. View reviews of target user 
-
-`Flow:` 
-
-***
-
-## 24. View my reviews
-
-`Flow:` 
-
-***
-# Misc.
-## 25. View geolocation details of a task
-
-`Flow:` 1 --> 2 --> 7 --> 8 --> 6 (tap on map) --> 19
-
-***
-
-##  26. View map of tasks
-
-`Flow:` 1 --> 2 --> 7 tap map icon --> 8 (Search shows nearby tasks) --> 17
-
-***
-
-##  27. Compress incoming photos
-
-`Flow:` 
-
-***
-
-##  10. Offline task management
-<br />
-
-`Flow:` 
-
-***
-
-# drafts
-## . View photograph
-
-`Flow:` 6 (tap on photo) --> 18
-
-
-***
-
-## . Add geolocation
- 
-`Flow:` 
-
-***
-
-## 11. Attach photograph
-<br />
+# Photographs
+## 20. Attach photograph
 
 `Flow:` 1 --> 2 --> 4 --> 10 --> tap add photo
 
 ***
 
-## . Map of tasks
+## 21. Compress incoming photos
 
 `Flow:` 
 
 ***
 
+## 22. View photograph
+
+`Flow:` 6 (tap on photo) --> 18
+
+***
+
+# Geolocation and Maps
+##  23. View map of tasks
+
+`Flow:` 1 --> 2 --> 7 tap map icon --> 8 (Search shows nearby tasks) --> 17
+
+***
+
+## 24. View geolocation details of a task
+
+`Flow:` 1 --> 2 --> 7 --> 8 --> 6 (tap on map) --> 19
+
+***
+
+## 25. Add geolocation
+ 
+`Flow:` 
+
+***
+
+# Offline Management
+##  26. Offline task management
+
+`Flow:` 
+
+***
+
+# Notifications
+## 27. User notified when someone bids on their task
+
+'Flow:'
+
+***
+
+## 28. User notified when bid is accepted/declined
+
+'Flow:'
+
+***
+
+## 29. User notified when task bidded on is deleted
+
+'Flow:'
+
+***
+
+# Wow Factors
+## 30. Write Review for target user 
+
+`Flow:` 
+
+***
+
+## 31. View reviews of target user 
+
+`Flow:` 
+
+***
+
+## 32. View my reviews
+
+`Flow:` 
+
+***
+
+## 33. Color wheel
+
+'Flow:'
+
+***
