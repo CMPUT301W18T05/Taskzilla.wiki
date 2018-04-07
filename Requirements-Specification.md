@@ -750,7 +750,7 @@ System displays 'no bids' message of some sort
 
 ##  28. User notified when someone bids on their tasks
 
-`Participators:` Task Requester
+`Participators:` Requester
 
 `Goal:` User is notified when someone else bids on their tasks
 
@@ -762,7 +762,7 @@ System displays 'no bids' message of some sort
 
 `Basic flow:`
 1. User is online
-2. Another user bids on task
+2. Another provider bids on task
 3. System sends notification to user
 
 `Exceptions:`
@@ -771,7 +771,7 @@ System displays 'no bids' message of some sort
 
 ##  29. User notified when bid is accepted/declined
 
-`Participators:` Task Provider
+`Participators:` Provider
 
 `Goal:` User is notified when task requester accepts/declines bid
 
@@ -783,7 +783,7 @@ System displays 'no bids' message of some sort
 
 `Basic flow:`
 1. User is online
-2. Task requester accepts/declines bid
+2. Requester accepts/declines bid
 3. System sends notification to user
 
 `Exceptions:`
@@ -792,7 +792,7 @@ System displays 'no bids' message of some sort
 
 ##  30. User notified when task bidded on is deleted
 
-`Participators:` Task Provider
+`Participators:` Provider
 
 `Goal:` User is notified when task requester deletes their task
 
@@ -804,7 +804,7 @@ System displays 'no bids' message of some sort
 
 `Basic flow:`
 1. User is online
-2. Task Requester deletes task
+2. Requester deletes task
 3. System sends notification to user
 
 `Exceptions:`
