@@ -638,23 +638,30 @@ System displays 'no bids' message of some sort
 
 # Geolocation and Maps
 
-## 24. Map of tasks
+##  24. View map of tasks
 
-`Participators:` User
+**US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
 
-`Goal:` User sees map of nearby tasks
+`Participators:` Provider
 
-`Trigger:` User presses on a map/nearby tasks button
+`Goal:` Provider sees a map of nearby tasks
 
-`Precondition:` Tasks exists
+`Trigger:` Provider selects to view map of tasks
 
-`Postcondition:` User is greeted with a 5km map of their area and nearby tasks
+`Precondition:`
+
+`Postcondition:` Provider is directed to a map with nearby tasks
 
 `Basic flow:`
-1. Provider clicks Map/Nearby tasks button
-2. System obtains displays an interactive map with all nearby tasks
+1. User selects to view map of tasks
+2. System directs Provider to a new page with a map with nearby tasks pinned
 
 `Exceptions:`
+
+2. Only tasks within 5km of the Provider's current location is shown
+2. If user has location services turned off
+2.1 Throw a message telling them to turn it on
+
 
 ***
 
@@ -688,33 +695,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-##  26. View map of tasks
-
-**US 10.03.01: As a task provider, I want to see a map of all tasks (that have locations), with status: requested or bidded, that are within 5 km of my current location.**
-
-`Participators:` Provider
-
-`Goal:` Provider sees a map of nearby tasks
-
-`Trigger:` Provider selects to view map of tasks
-
-`Precondition:`
-
-`Postcondition:` Provider is directed to a map with nearby tasks
-
-`Basic flow:`
-1. User selects to view map of tasks
-2. System directs Provider to a new page with a map with nearby tasks pinned
-
-`Exceptions:`
-
-2. Only tasks within 5km of the Provider's current location is shown
-2. If user has location services turned off
-2.1 Throw a message telling them to turn it on
-
-***
-
-## 27. Add geolocation
+## 26. Add geolocation
  
 `Participators:` Requester
 
@@ -738,7 +719,7 @@ System displays 'no bids' message of some sort
 
 # Offline Management
 
-##  28. Offline task management
+##  27. Offline task management
 
 **US 08.01.01: As a task requester, I want to add or edit tasks while off the network, and have these changes synchronized once I regain connectivity.**
 
@@ -767,7 +748,7 @@ System displays 'no bids' message of some sort
 
 # Wow Factors
 
-## 29. Write Review for target user 
+## 28. Write Review for target user 
 
 **"Wow" Factor: User able to rate and write a review for another after task done. Both a provider rating and a requester rating**
 
@@ -796,7 +777,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 30. View reviews of target user 
+## 29. View reviews of target user 
 
 **"Wow" Factor: A user is able to see another user's rating and reviews.**
 
@@ -819,7 +800,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 31. View my reviews
+## 30. View my reviews
 
 **"Wow" Factor: A user is able to view their own reviews.**
 
@@ -842,7 +823,7 @@ System displays 'no bids' message of some sort
 
 ***
 
-## 32. Color Wheel
+## 31. Color Wheel
 
 "Wow" Factor: User can change the color of their app
 
