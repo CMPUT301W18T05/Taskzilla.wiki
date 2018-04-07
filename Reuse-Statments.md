@@ -20,4 +20,4 @@
 
 * [Java Bitmap to Byte Array](https://stackoverflow.com/questions/4989182/converting-java-bitmap-to-byte-array)
 
-* [Ubuntu font license]()
+* [Ubuntu font license](https://github.com/CMPUT301W18T05/Taskzilla/tree/master/doc/License)
