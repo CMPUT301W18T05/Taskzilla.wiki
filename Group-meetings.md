@@ -55,3 +55,33 @@
 * Intent testing completed
 * Bug fixing
 * Javadoc comments completed
+
+## April 5, 2018
+
+* Split up tasks to each member
+* Bug fixing
+* Started map functions
+* Started notifications
+
+## April 6, 2018
+
+** Addressed feedback - Redundent comments
+** Geolocation working
+** Adding photos to task working
+
+## April 7, 2018
+
+** Bug fixing
+** Password implemented
+** Photo related use cases all completed
+** Started Wow factors: Review, color wheel
+** Prototype notifications working
+
+## April 8, 2018
+
+** Bug fixing
+** Notifications fully functional
+** Reviews fully functional
+** Color wheel fully funtional
+** Save color choice on device funtioning
+** Video started and finished
