@@ -79,5 +79,5 @@ Team:
 7. [Release Planning](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Release-Planning)
 8. [Reuse Statement](https://github.com/CMPUT301W18T05/Taskzilla/wiki/Reuse-Statments)
 9. Demo Presentation - Done in the lab
-10. [Promotional Video]()
+10. [Promotional Video](https://www.youtube.com/watch?v=UdgKvrAx-1I&feature=youtu.be)
 
