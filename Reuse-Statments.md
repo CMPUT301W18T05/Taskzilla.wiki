@@ -21,3 +21,9 @@
 * [Java Bitmap to Byte Array](https://stackoverflow.com/questions/4989182/converting-java-bitmap-to-byte-array)
 
 * [Ubuntu font license](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/License/UBUNTU%20FONT%20LICENCE.txt)
+
+* [Notification Badge](https://stackoverflow.com/questions/31968162/android-tablayout-tabs-with-notification-badge-like-whatsapp/40493102#404931)
+
+* [Font license](https://github.com/CMPUT301W18T05/Taskzilla/blob/master/doc/License/SIL%20Open%20Font%20License.txt)
+
+* [Recyclerview on image click](https://stackoverflow.com/questions/33264042/recyclerview-how-to-catch-the-onclick-on-an-imageview)
