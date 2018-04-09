@@ -85,3 +85,4 @@
 * Color wheel fully funtional
 * Save color choice on device funtioning
 * Video started and finished
+* Unit test and Intent test done
